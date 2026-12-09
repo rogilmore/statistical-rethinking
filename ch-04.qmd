@@ -287,3 +287,4 @@ contour_xyz(post$mu, post$sigma, post$prob)
 ```
 
 This is as good a stopping point as any. 2026-11-28-0754.
+
