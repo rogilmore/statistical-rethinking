@@ -288,3 +288,92 @@ contour_xyz(post$mu, post$sigma, post$prob)
 
 This is as good a stopping point as any. 2026-11-28-0754.
 
+Pick up work on 2026-12-09-0729.
+
+Plotting the heatmap on p. 65.
+
+
+```{r}
+#| label: fig-heatmap-posterior
+#| fig-cap: "Heatmap of posterior distribution from R Code 4.18 on p. 85"
+
+image_xyz(post$mu, post$sigma, post$prob)
+```
+
+### 4.3.4
+
+Let's sample the posterior.
+
+```{r}
+#| label: lst-code-4.19
+
+sample.rows <- sample(1:nrow(post), size = 1e4, replace = TRUE, prob = post$prob)
+sample.mu <- post$mu[sample.rows]
+sample.sigma <- post$sigma[sample.rows]
+```
+
+Then plot the sample.
+
+```{r}
+#| label: lst-code-4.20
+
+plot(sample.mu, sample.sigma, cex = 0.5, pch = 16, col = col.alpha(rangi2, 0.1))
+```
+
+We can also describe the samples statistically.
+
+```{r}
+#| label: lst-code-4.21-22
+
+dens(sample.mu)
+dens(sample.sigma)
+
+PI(sample.mu)
+PI(sample.sigma)
+```
+
+Let's next sample *n*=20 heights.
+
+::: {.callout-note}
+Beware changing variable names!
+
+I changed `d2` to `adults` above.
+So, I have to modify the code in @list-code-4.23 to make it compatible with the original.
+:::
+
+```{r}
+#| label: lst-code-4.23
+
+d3 <- sample(adults$height, size = 20)
+```
+
+Now, we estimate the posterior and plot it.
+
+```{r}
+#| label: lst-code-4.24
+
+mu.list <- seq(from = 150, to = 170, length.out = 200)
+sigma.list <- seq(from = 4, to = 20, length.out = 200)
+post2 <- expand.grid(mu = mu.list, sigma = sigma.list)
+
+post2$LL <- sapply(1:nrow(post2), function(i) sum(dnorm(d3, mean = post2$mu[i], sd = post2$sigma[i], log = TRUE)))
+post2$prod <- post2$LL + dnorm(post2$mu, 178, 20, log = TRUE) + dunif(post2$sigma, 0, 50, log = TRUE)
+post2$prob <- exp(post2$prod - max(post2$prod))
+
+sample2.rows <- sample(1:nrow(post2), size = 1e4, replace = TRUE)
+sample2.mu <- post2$mu[sample2.rows]
+sample2.sigma <- post2$sigma[sample2.rows]
+```
+
+```{r}
+#| label: fig-code-4.24
+
+plot(sample2.mu, sample2.sigma, cex = 0.5, col = col.alpha(rangi2, 0.1), xlab = "mu", ylab = "sigma", pch = 16)
+```
+
+```{r}
+dens(sample2.sigma, norm.comp = TRUE)
+```
+
+Stop now. 2026-12-09-0804.
+
