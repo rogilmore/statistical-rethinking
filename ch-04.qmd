@@ -338,7 +338,7 @@ Let's next sample *n*=20 heights.
 Beware changing variable names!
 
 I changed `d2` to `adults` above.
-So, I have to modify the code in @list-code-4.23 to make it compatible with the original.
+So, I have to modify the code in @lst-code-4.23 to make it compatible with the original.
 :::
 
 ```{r}
@@ -372,8 +372,82 @@ plot(sample2.mu, sample2.sigma, cex = 0.5, col = col.alpha(rangi2, 0.1), xlab = 
 ```
 
 ```{r}
+#| label: fig-code-4.25
 dens(sample2.sigma, norm.comp = TRUE)
 ```
 
 Stop now. 2026-12-09-0804.
 
+Start again. 2026-12-09-2006
+
+```{r}
+#| label: lst-code-4.26
+d2 <- adults
+```
+
+Specify the model in preparation for using `quap`.
+
+```{r}
+#| label: lst-code-4.27
+flist <- alist(
+  height ~ dnorm(mu, sigma),
+  mu ~ dnorm(178, 20),
+  sigma ~ dunif(0, 50)
+)
+```
+
+```{r}
+#| label: lst-code-4.28
+
+m4.1 <- quap(flist, data = d2)
+```
+
+```{r}
+#| label: lst-code-4.29
+
+precis(m4.1)
+```
+
+::: {.callout-note}
+## Mind your parameters
+
+When I first ran @lst-code-4.28, I got an error message.
+In looking again carefully, I had set the maximum value for sigma to 1, clearly an error.
+:::
+
+Picking good starting values is virtuous.
+
+```{r}
+#| label: lst-code-4.30
+
+start <- list(
+  mu = mean(d2$height),
+  sigma = sd(d2$height)
+)
+
+m4.2 <- quap(flist, data = d2, start = start)
+
+precis(m4.2)
+```
+
+Let's examine the effect of a narrow prior for $\mu$.
+
+```{r}
+#| label: lst-code-4.31
+
+m4.2.1 <- quap(flist = alist(
+  height ~ dnorm(mu, sigma),
+  mu ~ dnorm(178, 0.1),
+  sigma ~ dunif(0, 50)),
+  data = d2
+)
+
+precis(m4.2.1)
+```
+
+Sure enough, the interval for $\mu$ is narrower, but the interval for $\sigma$ is wider.
+There's no free lunch.
+
+Time to stop. 2026-12-09-2022.
+
+### 4.3.6
