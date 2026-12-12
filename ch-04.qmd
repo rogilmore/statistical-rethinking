@@ -451,3 +451,132 @@ There's no free lunch.
 Time to stop. 2026-12-09-2022.
 
 ### 4.3.6
+
+Back in the saddle. 2026-12-12-0939.
+
+```{r}
+#| label: lst-r-code-4.32
+
+vcov(m4.1)
+```
+
+```{r}
+#| label: lst-r-code-4.33
+
+diag(vcov(m4.1))
+cov2cor(vcov(m4.1))
+```
+
+The diagonal values in the variance/covariance matrix are the variances of $\mu$ and $\sigma$.
+
+```{r}
+#| label: lst-r-code-4.34
+post <- extract.samples( m4.1, n = 1e4 )
+head( post )
+```
+
+```{r}
+#| label: lst-r-code-4.35
+precis( post )
+```
+
+```{r}
+#| label: lst-r-code-4.36
+library(MASS)
+post <- mvrnorm(n = 1e4, mu = coef(m4.1), Sigma = vcov(m4.1))
+
+head(post)
+```
+
+## 4.4
+
+```{r}
+#| label: lst-r-code-4.37
+
+with(d2, plot(height ~ weight))
+```
+
+### 4.4.1
+
+```{r}
+#| label: lst-r-code-4.38
+
+set.seed(2971)
+N <- 100
+a <- rnorm(N, mean = 178, sd = 20)
+b <- rnorm(N, mean = 10, sd = 10)
+```
+
+```{r}
+#| label: lst-r-code-4.39
+
+plot(NULL, xlim = range(d2$weight), ylim = c(-100, 400),
+xlab = "weight", ylab = "height")
+abline(h = 0, lty = 2)
+abline(h = 272, lty = 1, lwd = 0.5)
+mtext("b ~ dnorm(0,10)")
+xbar <- mean(d2$weight)
+
+for (i in 1:N ){
+  curve(a[i] + b[i]*(x-xbar), from = min(d2$weight), to = max(d2$weight), add = TRUE, col = col.alpha("black", 0.2)) }
+```
+
+```{r}
+#| label: lst-r-code-4.40
+
+b <- rlnorm(n = 1e4, 0, 1)
+dens(b, xlim = c(0,5), adj = 0.1)
+```
+
+```{r}
+#| label: lst-r-code-4.41
+set.seed(2971)
+N <- 100
+a <- rnorm(N, 178, 20)
+b <- rlnorm(N, 0, 1)
+xbar <- mean(d2$weight)
+```
+
+```{r}
+#| label: fig-r-code-4.41
+
+plot(NULL, xlim = range(d2$weight), ylim = c(-100, 400),
+xlab = "weight", ylab = "height")
+abline(h = 0, lty = 2)
+abline(h = 272, lty = 1, lwd = 0.5)
+mtext("log(b) ~ dnorm(0,1)")
+xbar <- mean(d2$weight)
+
+for (i in 1:N )
+  curve(a[i] + b[i]*(x-xbar), add = TRUE, from = min(d2$weight), to = max(d2$weight), col = col.alpha("black", 0.2))
+```
+
+### 4.4.2
+
+```{r}
+#| label: lst-r-code-4.42
+m4.3 <- quap(
+  alist(height ~ dnorm(mu, sigma),
+  mu <- a + b*(weight - xbar),
+  a ~ dnorm(178, 20),
+  b ~ dlnorm(0, 1),
+  sigma ~ dunif(0, 50)),
+  data = d2)
+```
+
+### 4.4.3
+
+View model using `precis()`.
+
+```{r}
+#| label: lst-r-code-4.44
+precis(m4.3)
+```
+
+```{r}
+#| label: lst-r-code-4.45
+
+round(vcov(m4.3), digits = 3)
+```
+
+Let's stop here. 2026-12-12-1034.
