@@ -338,7 +338,7 @@ Let's next sample *n*=20 heights.
 Beware changing variable names!
 
 I changed `d2` to `adults` above.
-So, I have to modify the code in @lst-code-4.23 to make it compatible with the original.
+So, I have to modify the code in @lst-r-code-4.23 to make it compatible with the original.
 :::
 
 ```{r}
@@ -397,13 +397,13 @@ flist <- alist(
 ```
 
 ```{r}
-#| label: lst-code-4.28
+#| label: lst-r-code-4.28
 
 m4.1 <- quap(flist, data = d2)
 ```
 
 ```{r}
-#| label: lst-code-4.29
+#| label: lst-r-code-4.29
 
 precis(m4.1)
 ```
@@ -411,7 +411,7 @@ precis(m4.1)
 ::: {.callout-note}
 ## Mind your parameters
 
-When I first ran @lst-code-4.28, I got an error message.
+When I first ran @lst-r-code-4.28, I got an error message.
 In looking again carefully, I had set the maximum value for sigma to 1, clearly an error.
 :::
 
@@ -580,3 +580,6 @@ round(vcov(m4.3), digits = 3)
 ```
 
 Let's stop here. 2026-12-12-1034.
+
+Start up again 2026-12-22-0809.
+

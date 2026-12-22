@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-12-09">
+<meta name="dcterms.date" content="2026-12-22">
 
 <title>Chapter 4 – Gilmore rethinks</title>
 <style>
@@ -243,6 +243,12 @@ window.Quarto = {
   <li><a href="#section-8" id="toc-section-8" class="nav-link" data-scroll-target="#section-8">4.3.4</a></li>
   <li><a href="#section-9" id="toc-section-9" class="nav-link" data-scroll-target="#section-9">4.3.6</a></li>
   </ul></li>
+  <li><a href="#section-10" id="toc-section-10" class="nav-link" data-scroll-target="#section-10">4.4</a>
+  <ul>
+  <li><a href="#section-11" id="toc-section-11" class="nav-link" data-scroll-target="#section-11">4.4.1</a></li>
+  <li><a href="#section-12" id="toc-section-12" class="nav-link" data-scroll-target="#section-12">4.4.2</a></li>
+  <li><a href="#section-13" id="toc-section-13" class="nav-link" data-scroll-target="#section-13">4.4.3</a></li>
+  </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/rogilmore/statistical-rethinking/edit/main/src/ch-04.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/rogilmore/statistical-rethinking/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -262,14 +268,14 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 9, 2026</p>
+      <p class="date">December 22, 2026</p>
     </div>
   </div>
   
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 9, 2026</p>
+      <p class="date-modified">December 22, 2026</p>
     </div>
   </div>
     
@@ -927,7 +933,7 @@ Figure&nbsp;16: Heatmap of posterior distribution from R Code 4.18 on p.&nbsp;85
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>      5%      94% 
-7.323232 8.252525 </code></pre>
+7.303030 8.252525 </code></pre>
 </div>
 </div>
 <p>Let’s next sample <em>n</em>=20 heights.</p>
@@ -942,7 +948,7 @@ Note
 </div>
 <div class="callout-body-container callout-body">
 <p>Beware changing variable names!</p>
-<p>I changed <code>d2</code> to <code>adults</code> above. So, I have to modify the code in <strong>?@lst-code-4.23</strong> to make it compatible with the original.</p>
+<p>I changed <code>d2</code> to <code>adults</code> above. So, I have to modify the code in <strong>?@lst-r-code-4.23</strong> to make it compatible with the original.</p>
 </div>
 </div>
 <div class="cell">
@@ -1035,9 +1041,9 @@ Figure&nbsp;18
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb62"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4<span class="fl">.1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>            mean        sd       5.5%      94.5%
-mu    154.606890 0.4120344 153.948380 155.265401
-sigma   7.732079 0.2914563   7.266275   8.197882</code></pre>
+<pre><code>           mean        sd       5.5%      94.5%
+mu    154.60703 0.4119966 153.948578 155.265478
+sigma   7.73137 0.2913895   7.265673   8.197067</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -1050,7 +1056,7 @@ sigma   7.732079 0.2914563   7.266275   8.197882</code></pre>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>When I first ran <strong>?@lst-code-4.28</strong>, I got an error message. In looking again carefully, I had set the maximum value for sigma to 1, clearly an error.</p>
+<p>When I first ran <strong>?@lst-r-code-4.28</strong>, I got an error message. In looking again carefully, I had set the maximum value for sigma to 1, clearly an error.</p>
 </div>
 </div>
 <p>Picking good starting values is virtuous.</p>
@@ -1087,15 +1093,248 @@ sigma   7.731333 0.2913860   7.265642   8.197024</code></pre>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>           mean        sd      5.5%     94.5%
-mu    177.86376 0.1002354 177.70357 178.02396
-sigma  24.51762 0.9289282  23.03302  26.00223</code></pre>
+mu    177.86375 0.1002354 177.70356 178.02395
+sigma  24.51757 0.9289230  23.03297  26.00216</code></pre>
 </div>
 </div>
 <p>Sure enough, the interval for <span class="math inline">\(\mu\)</span> is narrower, but the interval for <span class="math inline">\(\sigma\)</span> is wider. There’s no free lunch.</p>
 <p>Time to stop. 2026-12-09-2022.</p>
 </section>
 <section id="section-9" class="level3">
+<h3 class="anchored" data-anchor-id="section-9">4.3.6</h3>
+<p>Back in the saddle. 2026-12-12-0939.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb68"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a><span class="fu">vcov</span>(m4<span class="fl">.1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>                mu        sigma
+mu    0.1697412327 0.0002181233
+sigma 0.0002181233 0.0849078601</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb70"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a><span class="fu">diag</span>(<span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>        mu      sigma 
+0.16974123 0.08490786 </code></pre>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb72"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cov2cor</span>(<span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>               mu       sigma
+mu    1.000000000 0.001816914
+sigma 0.001816914 1.000000000</code></pre>
+</div>
+</div>
+<p>The diagonal values in the variance/covariance matrix are the variances of <span class="math inline">\(\mu\)</span> and <span class="math inline">\(\sigma\)</span>.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb74"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a>post <span class="ot">&lt;-</span> <span class="fu">extract.samples</span>( m4<span class="fl">.1</span>, <span class="at">n =</span> <span class="fl">1e4</span> )</span>
+<span id="cb74-2"><a href="#cb74-2" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>( post )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>        mu    sigma
+1 154.2053 7.970338
+2 154.0031 7.637322
+3 154.3257 7.717499
+4 154.9631 7.962041
+5 154.6466 8.057530
+6 154.7396 8.325981</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb76"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>( post )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>            mean        sd       5.5%      94.5%   histogram
+mu    154.614209 0.4109801 153.966966 155.275323     ▁▁▅▇▂▁▁
+sigma   7.734028 0.2901339   7.273888   8.200707 ▁▁▁▂▅▇▇▃▁▁▁</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb78"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(MASS)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>
+Attaching package: 'MASS'</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>The following object is masked from 'package:dplyr':
 
+    select</code></pre>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb81"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a>post <span class="ot">&lt;-</span> <span class="fu">mvrnorm</span>(<span class="at">n =</span> <span class="fl">1e4</span>, <span class="at">mu =</span> <span class="fu">coef</span>(m4<span class="fl">.1</span>), <span class="at">Sigma =</span> <span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span>
+<span id="cb81-2"><a href="#cb81-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb81-3"><a href="#cb81-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(post)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>           mu    sigma
+[1,] 155.5836 8.144758
+[2,] 153.9591 8.036484
+[3,] 154.4108 7.953547
+[4,] 154.6281 8.167956
+[5,] 154.5378 7.792808
+[6,] 154.4447 7.774864</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="section-10" class="level2">
+<h2 class="anchored" data-anchor-id="section-10">4.4</h2>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb83"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a><span class="fu">with</span>(d2, <span class="fu">plot</span>(height <span class="sc">~</span> weight))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="ch-04_files/figure-html/lst-r-code-4.37-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<section id="section-11" class="level3">
+<h3 class="anchored" data-anchor-id="section-11">4.4.1</h3>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb84"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">2971</span>)</span>
+<span id="cb84-2"><a href="#cb84-2" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">100</span></span>
+<span id="cb84-3"><a href="#cb84-3" aria-hidden="true" tabindex="-1"></a>a <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(N, <span class="at">mean =</span> <span class="dv">178</span>, <span class="at">sd =</span> <span class="dv">20</span>)</span>
+<span id="cb84-4"><a href="#cb84-4" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(N, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">10</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb85"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb85-1"><a href="#cb85-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="cn">NULL</span>, <span class="at">xlim =</span> <span class="fu">range</span>(d2<span class="sc">$</span>weight), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">100</span>, <span class="dv">400</span>),</span>
+<span id="cb85-2"><a href="#cb85-2" aria-hidden="true" tabindex="-1"></a><span class="at">xlab =</span> <span class="st">"weight"</span>, <span class="at">ylab =</span> <span class="st">"height"</span>)</span>
+<span id="cb85-3"><a href="#cb85-3" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">0</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
+<span id="cb85-4"><a href="#cb85-4" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">272</span>, <span class="at">lty =</span> <span class="dv">1</span>, <span class="at">lwd =</span> <span class="fl">0.5</span>)</span>
+<span id="cb85-5"><a href="#cb85-5" aria-hidden="true" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">"b ~ dnorm(0,10)"</span>)</span>
+<span id="cb85-6"><a href="#cb85-6" aria-hidden="true" tabindex="-1"></a>xbar <span class="ot">&lt;-</span> <span class="fu">mean</span>(d2<span class="sc">$</span>weight)</span>
+<span id="cb85-7"><a href="#cb85-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb85-8"><a href="#cb85-8" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>N ){</span>
+<span id="cb85-9"><a href="#cb85-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">curve</span>(a[i] <span class="sc">+</span> b[i]<span class="sc">*</span>(x<span class="sc">-</span>xbar), <span class="at">from =</span> <span class="fu">min</span>(d2<span class="sc">$</span>weight), <span class="at">to =</span> <span class="fu">max</span>(d2<span class="sc">$</span>weight), <span class="at">add =</span> <span class="cn">TRUE</span>, <span class="at">col =</span> <span class="fu">col.alpha</span>(<span class="st">"black"</span>, <span class="fl">0.2</span>)) }</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="ch-04_files/figure-html/lst-r-code-4.39-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb86"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fu">rlnorm</span>(<span class="at">n =</span> <span class="fl">1e4</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb86-2"><a href="#cb86-2" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(b, <span class="at">xlim =</span> <span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">5</span>), <span class="at">adj =</span> <span class="fl">0.1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="ch-04_files/figure-html/lst-r-code-4.40-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb87"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">2971</span>)</span>
+<span id="cb87-2"><a href="#cb87-2" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">100</span></span>
+<span id="cb87-3"><a href="#cb87-3" aria-hidden="true" tabindex="-1"></a>a <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(N, <span class="dv">178</span>, <span class="dv">20</span>)</span>
+<span id="cb87-4"><a href="#cb87-4" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fu">rlnorm</span>(N, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb87-5"><a href="#cb87-5" aria-hidden="true" tabindex="-1"></a>xbar <span class="ot">&lt;-</span> <span class="fu">mean</span>(d2<span class="sc">$</span>weight)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb88"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="cn">NULL</span>, <span class="at">xlim =</span> <span class="fu">range</span>(d2<span class="sc">$</span>weight), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">100</span>, <span class="dv">400</span>),</span>
+<span id="cb88-2"><a href="#cb88-2" aria-hidden="true" tabindex="-1"></a><span class="at">xlab =</span> <span class="st">"weight"</span>, <span class="at">ylab =</span> <span class="st">"height"</span>)</span>
+<span id="cb88-3"><a href="#cb88-3" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">0</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
+<span id="cb88-4"><a href="#cb88-4" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">272</span>, <span class="at">lty =</span> <span class="dv">1</span>, <span class="at">lwd =</span> <span class="fl">0.5</span>)</span>
+<span id="cb88-5"><a href="#cb88-5" aria-hidden="true" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">"log(b) ~ dnorm(0,1)"</span>)</span>
+<span id="cb88-6"><a href="#cb88-6" aria-hidden="true" tabindex="-1"></a>xbar <span class="ot">&lt;-</span> <span class="fu">mean</span>(d2<span class="sc">$</span>weight)</span>
+<span id="cb88-7"><a href="#cb88-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb88-8"><a href="#cb88-8" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>N )</span>
+<span id="cb88-9"><a href="#cb88-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">curve</span>(a[i] <span class="sc">+</span> b[i]<span class="sc">*</span>(x<span class="sc">-</span>xbar), <span class="at">add =</span> <span class="cn">TRUE</span>, <span class="at">from =</span> <span class="fu">min</span>(d2<span class="sc">$</span>weight), <span class="at">to =</span> <span class="fu">max</span>(d2<span class="sc">$</span>weight), <span class="at">col =</span> <span class="fu">col.alpha</span>(<span class="st">"black"</span>, <span class="fl">0.2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div id="fig-r-code-4.41" class="quarto-float quarto-figure quarto-figure-center anchored" width="672">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-r-code-4.41-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="ch-04_files/figure-html/fig-r-code-4.41-1.png" id="fig-r-code-4.41" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-r-code-4.41-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;19
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="section-12" class="level3">
+<h3 class="anchored" data-anchor-id="section-12">4.4.2</h3>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb89"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb89-1"><a href="#cb89-1" aria-hidden="true" tabindex="-1"></a>m4<span class="fl">.3</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(</span>
+<span id="cb89-2"><a href="#cb89-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">alist</span>(height <span class="sc">~</span> <span class="fu">dnorm</span>(mu, sigma),</span>
+<span id="cb89-3"><a href="#cb89-3" aria-hidden="true" tabindex="-1"></a>  mu <span class="ot">&lt;-</span> a <span class="sc">+</span> b<span class="sc">*</span>(weight <span class="sc">-</span> xbar),</span>
+<span id="cb89-4"><a href="#cb89-4" aria-hidden="true" tabindex="-1"></a>  a <span class="sc">~</span> <span class="fu">dnorm</span>(<span class="dv">178</span>, <span class="dv">20</span>),</span>
+<span id="cb89-5"><a href="#cb89-5" aria-hidden="true" tabindex="-1"></a>  b <span class="sc">~</span> <span class="fu">dlnorm</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
+<span id="cb89-6"><a href="#cb89-6" aria-hidden="true" tabindex="-1"></a>  sigma <span class="sc">~</span> <span class="fu">dunif</span>(<span class="dv">0</span>, <span class="dv">50</span>)),</span>
+<span id="cb89-7"><a href="#cb89-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> d2)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+</section>
+<section id="section-13" class="level3">
+<h3 class="anchored" data-anchor-id="section-13">4.4.3</h3>
+<p>View model using <code>precis()</code>.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb90"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4<span class="fl">.3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>             mean         sd        5.5%       94.5%
+a     154.6013671 0.27030766 154.1693633 155.0333710
+b       0.9032807 0.04192363   0.8362787   0.9702828
+sigma   5.0718809 0.19115478   4.7663786   5.3773831</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb92"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">vcov</span>(m4<span class="fl">.3</span>), <span class="at">digits =</span> <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>          a     b sigma
+a     0.073 0.000 0.000
+b     0.000 0.002 0.000
+sigma 0.000 0.000 0.037</code></pre>
+</div>
+</div>
+<p>Let’s stop here. 2026-12-12-1034.</p>
+<p>Start up again 2026-12-22-0809.</p>
 
 
 <!-- -->
@@ -1104,7 +1343,7 @@ sigma  24.51762 0.9289282  23.03302  26.00223</code></pre>
 </section>
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">4.3.6</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-McElreath2020-fg" class="csl-entry" role="listitem">
 McElreath, R. (2020). <em>Statistical rethinking: A <span>B</span>ayesian course with examples in <span>R</span> and <span>STAN</span></em> (2nd ed.). Philadelphia, PA: Chapman &amp; Hall/CRC.
 </div>
@@ -1645,459 +1884,590 @@ McElreath, R. (2020). <em>Statistical rethinking: A <span>B</span>ayesian course
   <div class="nav-page nav-page-next">
   </div>
 </nav><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb68" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb68-1"><a href="#cb68-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb68-2"><a href="#cb68-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Chapter 4"</span></span>
-<span id="cb68-3"><a href="#cb68-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> html</span></span>
-<span id="cb68-4"><a href="#cb68-4" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb68-5"><a href="#cb68-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-6"><a href="#cb68-6" aria-hidden="true" tabindex="-1"></a><span class="fu">## About</span></span>
-<span id="cb68-7"><a href="#cb68-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-8"><a href="#cb68-8" aria-hidden="true" tabindex="-1"></a>This page summarizes work related to chapter 4 of *Statistical Rethinking* <span class="co">[</span><span class="ot">-@McElreath2020-fg</span><span class="co">]</span>.</span>
-<span id="cb68-9"><a href="#cb68-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-10"><a href="#cb68-10" aria-hidden="true" tabindex="-1"></a><span class="fu">## Setup</span></span>
-<span id="cb68-11"><a href="#cb68-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-12"><a href="#cb68-12" aria-hidden="true" tabindex="-1"></a>Source key libraries for more efficient and readable code.</span>
-<span id="cb68-13"><a href="#cb68-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-16"><a href="#cb68-16" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-17"><a href="#cb68-17" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(rethinking)</span>
-<span id="cb68-18"><a href="#cb68-18" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
-<span id="cb68-19"><a href="#cb68-19" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
-<span id="cb68-20"><a href="#cb68-20" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-21"><a href="#cb68-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-22"><a href="#cb68-22" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4.1</span></span>
-<span id="cb68-23"><a href="#cb68-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-26"><a href="#cb68-26" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-27"><a href="#cb68-27" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-hist-random-walk</span></span>
-<span id="cb68-28"><a href="#cb68-28" aria-hidden="true" tabindex="-1"></a>pos <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="at">n =</span> <span class="dv">1000</span>, <span class="fu">sum</span>(<span class="fu">runif</span>(<span class="at">n =</span> <span class="dv">16</span>, <span class="at">min =</span> <span class="sc">-</span><span class="dv">1</span>, <span class="at">max =</span> <span class="dv">1</span>)))</span>
-<span id="cb68-29"><a href="#cb68-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-30"><a href="#cb68-30" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(pos)</span>
-<span id="cb68-31"><a href="#cb68-31" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-32"><a href="#cb68-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-33"><a href="#cb68-33" aria-hidden="true" tabindex="-1"></a>To replicate Figure 4.2.</span>
-<span id="cb68-34"><a href="#cb68-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-37"><a href="#cb68-37" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-38"><a href="#cb68-38" aria-hidden="true" tabindex="-1"></a>rw <span class="ot">&lt;-</span> <span class="cf">function</span>(<span class="at">steps =</span> <span class="dv">1</span>, <span class="at">n =</span> <span class="dv">50</span>) {</span>
-<span id="cb68-39"><a href="#cb68-39" aria-hidden="true" tabindex="-1"></a>  df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">trajectory =</span> <span class="dv">1</span><span class="sc">:</span>n, <span class="at">step =</span> <span class="fu">rep</span>(<span class="dv">0</span>, n), <span class="at">pos =</span> <span class="fu">rep</span>(<span class="dv">0</span>, n))</span>
-<span id="cb68-40"><a href="#cb68-40" aria-hidden="true" tabindex="-1"></a>  this_df <span class="ot">&lt;-</span> df</span>
-<span id="cb68-41"><a href="#cb68-41" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>steps) {</span>
-<span id="cb68-42"><a href="#cb68-42" aria-hidden="true" tabindex="-1"></a>    new_pos <span class="ot">&lt;-</span> this_df<span class="sc">$</span>pos <span class="sc">+</span> <span class="fu">runif</span>(n, <span class="sc">-</span><span class="dv">1</span>, <span class="dv">1</span>)</span>
-<span id="cb68-43"><a href="#cb68-43" aria-hidden="true" tabindex="-1"></a>    this_df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">trajectory =</span> <span class="dv">1</span><span class="sc">:</span>n, <span class="at">step =</span> <span class="fu">rep</span>(i, n), <span class="at">pos =</span> new_pos)</span>
-<span id="cb68-44"><a href="#cb68-44" aria-hidden="true" tabindex="-1"></a>    df <span class="ot">&lt;-</span> <span class="fu">rbind</span>(df, this_df)</span>
-<span id="cb68-45"><a href="#cb68-45" aria-hidden="true" tabindex="-1"></a>  }</span>
-<span id="cb68-46"><a href="#cb68-46" aria-hidden="true" tabindex="-1"></a>  df</span>
-<span id="cb68-47"><a href="#cb68-47" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb68-48"><a href="#cb68-48" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-49"><a href="#cb68-49" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-52"><a href="#cb68-52" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-53"><a href="#cb68-53" aria-hidden="true" tabindex="-1"></a>rw16 <span class="ot">&lt;-</span> <span class="fu">rw</span>(<span class="dv">16</span>)</span>
-<span id="cb68-54"><a href="#cb68-54" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-55"><a href="#cb68-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-58"><a href="#cb68-58" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-59"><a href="#cb68-59" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-random-walks</span></span>
-<span id="cb68-60"><a href="#cb68-60" aria-hidden="true" tabindex="-1"></a>rw16 <span class="sc">|&gt;</span></span>
-<span id="cb68-61"><a href="#cb68-61" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
-<span id="cb68-62"><a href="#cb68-62" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">x =</span> step, <span class="at">y =</span> pos, <span class="at">group =</span> trajectory), <span class="at">alpha =</span> <span class="fl">0.2</span>)</span>
-<span id="cb68-63"><a href="#cb68-63" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-64"><a href="#cb68-64" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-67"><a href="#cb68-67" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-68"><a href="#cb68-68" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-hist-position</span></span>
-<span id="cb68-69"><a href="#cb68-69" aria-hidden="true" tabindex="-1"></a>rw16 <span class="sc">|&gt;</span></span>
-<span id="cb68-70"><a href="#cb68-70" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
-<span id="cb68-71"><a href="#cb68-71" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(<span class="fu">aes</span>(<span class="at">x =</span> pos), <span class="at">bins =</span> <span class="dv">12</span>)</span>
-<span id="cb68-72"><a href="#cb68-72" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-73"><a href="#cb68-73" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-74"><a href="#cb68-74" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.1.2</span></span>
-<span id="cb68-75"><a href="#cb68-75" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-78"><a href="#cb68-78" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-79"><a href="#cb68-79" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.3</span></span>
-<span id="cb68-80"><a href="#cb68-80" aria-hidden="true" tabindex="-1"></a>growth <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="at">n =</span> <span class="dv">10000</span>, <span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, <span class="fl">0.2</span>)))</span>
-<span id="cb68-81"><a href="#cb68-81" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(growth, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb68-82"><a href="#cb68-82" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-83"><a href="#cb68-83" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-86"><a href="#cb68-86" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-87"><a href="#cb68-87" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.4</span></span>
-<span id="cb68-88"><a href="#cb68-88" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-89"><a href="#cb68-89" aria-hidden="true" tabindex="-1"></a>big <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="dv">10000</span>, <span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, <span class="fl">0.5</span>)))</span>
-<span id="cb68-90"><a href="#cb68-90" aria-hidden="true" tabindex="-1"></a>small <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="dv">10000</span>, <span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, .<span class="dv">01</span>)))</span>
-<span id="cb68-91"><a href="#cb68-91" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-92"><a href="#cb68-92" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-93"><a href="#cb68-93" aria-hidden="true" tabindex="-1"></a>::: {.panel-tabset}</span>
-<span id="cb68-94"><a href="#cb68-94" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-95"><a href="#cb68-95" aria-hidden="true" tabindex="-1"></a><span class="fu">## Big product</span></span>
-<span id="cb68-96"><a href="#cb68-96" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-99"><a href="#cb68-99" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-100"><a href="#cb68-100" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.4-big</span></span>
-<span id="cb68-101"><a href="#cb68-101" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-102"><a href="#cb68-102" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(big, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb68-103"><a href="#cb68-103" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-104"><a href="#cb68-104" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-105"><a href="#cb68-105" aria-hidden="true" tabindex="-1"></a><span class="fu">## Small product</span></span>
-<span id="cb68-106"><a href="#cb68-106" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-109"><a href="#cb68-109" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-110"><a href="#cb68-110" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.4-small</span></span>
-<span id="cb68-111"><a href="#cb68-111" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-112"><a href="#cb68-112" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(small, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb68-113"><a href="#cb68-113" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-114"><a href="#cb68-114" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-115"><a href="#cb68-115" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb68-116"><a href="#cb68-116" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-117"><a href="#cb68-117" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.1.3</span></span>
-<span id="cb68-118"><a href="#cb68-118" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-121"><a href="#cb68-121" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-122"><a href="#cb68-122" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.5-log</span></span>
-<span id="cb68-123"><a href="#cb68-123" aria-hidden="true" tabindex="-1"></a>log.big <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="dv">10000</span>, <span class="fu">log</span>(<span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, <span class="fl">0.5</span>))))</span>
-<span id="cb68-124"><a href="#cb68-124" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(log.big, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb68-125"><a href="#cb68-125" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-126"><a href="#cb68-126" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-127"><a href="#cb68-127" aria-hidden="true" tabindex="-1"></a>So, the log product is nearly Gaussian.</span>
-<span id="cb68-128"><a href="#cb68-128" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-129"><a href="#cb68-129" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.1.4</span></span>
-<span id="cb68-130"><a href="#cb68-130" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-131"><a href="#cb68-131" aria-hidden="true" tabindex="-1"></a>Merely as an exercise to practice LaTex, here is the equation on p. 76:</span>
-<span id="cb68-132"><a href="#cb68-132" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-133"><a href="#cb68-133" aria-hidden="true" tabindex="-1"></a>$$p(y|\mu,\sigma)=\frac{1}{\sqrt{2\pi\sigma^2}}exp(-\frac{(y-\mu)^2}{2\sigma^2})$$</span>
-<span id="cb68-134"><a href="#cb68-134" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-135"><a href="#cb68-135" aria-hidden="true" tabindex="-1"></a>Let's also try the $\tau$ version:</span>
-<span id="cb68-136"><a href="#cb68-136" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-137"><a href="#cb68-137" aria-hidden="true" tabindex="-1"></a>$$p(y|\mu,\tau)=\sqrt{\frac{\tau}{2\pi}}exp(-\frac{1}{2}\tau(y-\mu)^2)$$</span>
-<span id="cb68-138"><a href="#cb68-138" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-139"><a href="#cb68-139" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4.2</span></span>
-<span id="cb68-140"><a href="#cb68-140" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-141"><a href="#cb68-141" aria-hidden="true" tabindex="-1"></a>For my own amusement I decided to create a function around *R code 4.6*.</span>
-<span id="cb68-142"><a href="#cb68-142" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-145"><a href="#cb68-145" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-146"><a href="#cb68-146" aria-hidden="true" tabindex="-1"></a>earth_water <span class="ot">&lt;-</span> <span class="cf">function</span>(<span class="at">w =</span> <span class="dv">6</span>, <span class="at">n =</span> <span class="dv">9</span>, <span class="at">l =</span> <span class="dv">100</span>) {</span>
-<span id="cb68-147"><a href="#cb68-147" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">is.number</span>(w)</span>
-<span id="cb68-148"><a href="#cb68-148" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">is.number</span>(n)</span>
-<span id="cb68-149"><a href="#cb68-149" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">is.number</span>(l)</span>
-<span id="cb68-150"><a href="#cb68-150" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(w <span class="sc">&gt;=</span> <span class="dv">0</span>)</span>
-<span id="cb68-151"><a href="#cb68-151" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(n <span class="sc">&gt;</span> <span class="dv">0</span>)</span>
-<span id="cb68-152"><a href="#cb68-152" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(n <span class="sc">&gt;=</span> w)</span>
-<span id="cb68-153"><a href="#cb68-153" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(l <span class="sc">&gt;</span> <span class="dv">0</span>)</span>
-<span id="cb68-154"><a href="#cb68-154" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-155"><a href="#cb68-155" aria-hidden="true" tabindex="-1"></a>  p_grid <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">0</span>, <span class="at">to =</span> <span class="dv">1</span>, <span class="at">length.out =</span> l)</span>
-<span id="cb68-156"><a href="#cb68-156" aria-hidden="true" tabindex="-1"></a>  posterior <span class="ot">&lt;-</span> <span class="fu">dbinom</span>(w, n, p_grid) <span class="sc">*</span> <span class="fu">dunif</span>(p_grid, <span class="dv">0</span>, <span class="dv">1</span>)</span>
-<span id="cb68-157"><a href="#cb68-157" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-158"><a href="#cb68-158" aria-hidden="true" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">p =</span> p_grid, <span class="at">post =</span> posterior <span class="sc">/</span> <span class="fu">sum</span>(posterior))</span>
-<span id="cb68-159"><a href="#cb68-159" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb68-160"><a href="#cb68-160" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-161"><a href="#cb68-161" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-162"><a href="#cb68-162" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4.3 Gaussian model of height</span></span>
-<span id="cb68-163"><a href="#cb68-163" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-164"><a href="#cb68-164" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.1</span></span>
-<span id="cb68-165"><a href="#cb68-165" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-168"><a href="#cb68-168" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-169"><a href="#cb68-169" aria-hidden="true" tabindex="-1"></a><span class="fu">data</span>(Howell1)</span>
-<span id="cb68-170"><a href="#cb68-170" aria-hidden="true" tabindex="-1"></a>d <span class="ot">&lt;-</span> Howell1</span>
-<span id="cb68-171"><a href="#cb68-171" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(d)</span>
-<span id="cb68-172"><a href="#cb68-172" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-173"><a href="#cb68-173" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-176"><a href="#cb68-176" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-177"><a href="#cb68-177" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(d)</span>
-<span id="cb68-178"><a href="#cb68-178" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-179"><a href="#cb68-179" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-180"><a href="#cb68-180" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
-<span id="cb68-181"><a href="#cb68-181" aria-hidden="true" tabindex="-1"></a><span class="fu">## Nice summary function!</span></span>
-<span id="cb68-182"><a href="#cb68-182" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-183"><a href="#cb68-183" aria-hidden="true" tabindex="-1"></a>The <span class="in">`precis()`</span> function does a nice job.</span>
-<span id="cb68-184"><a href="#cb68-184" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb68-185"><a href="#cb68-185" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-186"><a href="#cb68-186" aria-hidden="true" tabindex="-1"></a>I'm going to take a visualize-first strategy here.</span>
-<span id="cb68-187"><a href="#cb68-187" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-188"><a href="#cb68-188" aria-hidden="true" tabindex="-1"></a>::: {.panel-tabset}</span>
-<span id="cb68-189"><a href="#cb68-189" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-190"><a href="#cb68-190" aria-hidden="true" tabindex="-1"></a><span class="fu">## Height by weight</span></span>
-<span id="cb68-191"><a href="#cb68-191" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-194"><a href="#cb68-194" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-195"><a href="#cb68-195" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-howell1-height-weight</span></span>
-<span id="cb68-196"><a href="#cb68-196" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-197"><a href="#cb68-197" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
-<span id="cb68-198"><a href="#cb68-198" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">sex =</span> <span class="fu">if_else</span>(male <span class="sc">==</span> <span class="dv">1</span>, <span class="st">"M"</span>, <span class="st">"F"</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb68-199"><a href="#cb68-199" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
-<span id="cb68-200"><a href="#cb68-200" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> weight, <span class="at">y =</span> height, <span class="at">color =</span> sex))</span>
-<span id="cb68-201"><a href="#cb68-201" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-202"><a href="#cb68-202" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-203"><a href="#cb68-203" aria-hidden="true" tabindex="-1"></a><span class="fu">## Height by age</span></span>
-<span id="cb68-204"><a href="#cb68-204" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-207"><a href="#cb68-207" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-208"><a href="#cb68-208" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-howell1-height-age</span></span>
-<span id="cb68-209"><a href="#cb68-209" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
-<span id="cb68-210"><a href="#cb68-210" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">sex =</span> <span class="fu">if_else</span>(male <span class="sc">==</span> <span class="dv">1</span>, <span class="st">"M"</span>, <span class="st">"F"</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb68-211"><a href="#cb68-211" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
-<span id="cb68-212"><a href="#cb68-212" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> height, <span class="at">color =</span> sex))</span>
-<span id="cb68-213"><a href="#cb68-213" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-214"><a href="#cb68-214" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-215"><a href="#cb68-215" aria-hidden="true" tabindex="-1"></a><span class="fu">## Weight by age</span></span>
-<span id="cb68-216"><a href="#cb68-216" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-219"><a href="#cb68-219" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-220"><a href="#cb68-220" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-howell1-weight-age</span></span>
-<span id="cb68-221"><a href="#cb68-221" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
-<span id="cb68-222"><a href="#cb68-222" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">sex =</span> <span class="fu">if_else</span>(male <span class="sc">==</span> <span class="dv">1</span>, <span class="st">"M"</span>, <span class="st">"F"</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb68-223"><a href="#cb68-223" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
-<span id="cb68-224"><a href="#cb68-224" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> weight, <span class="at">color =</span> sex))</span>
-<span id="cb68-225"><a href="#cb68-225" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-226"><a href="#cb68-226" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-227"><a href="#cb68-227" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb68-228"><a href="#cb68-228" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-229"><a href="#cb68-229" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-230"><a href="#cb68-230" aria-hidden="true" tabindex="-1"></a>Based on these figures, I believe the following:</span>
-<span id="cb68-231"><a href="#cb68-231" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-232"><a href="#cb68-232" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>There is a curvilinear relationship between weight and height across age.</span>
-<span id="cb68-233"><a href="#cb68-233" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Both height and weight increase in people younger than 18-20, then asymptote.</span>
-<span id="cb68-234"><a href="#cb68-234" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Men are taller than women for a given weight.</span>
-<span id="cb68-235"><a href="#cb68-235" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-236"><a href="#cb68-236" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.2</span></span>
-<span id="cb68-237"><a href="#cb68-237" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-238"><a href="#cb68-238" aria-hidden="true" tabindex="-1"></a>Returning to the text, the model specified focuses on adults.</span>
-<span id="cb68-239"><a href="#cb68-239" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-242"><a href="#cb68-242" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-243"><a href="#cb68-243" aria-hidden="true" tabindex="-1"></a>adults <span class="ot">&lt;-</span> d[d<span class="sc">$</span>age <span class="sc">&gt;=</span> <span class="dv">18</span>, ]</span>
-<span id="cb68-244"><a href="#cb68-244" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-245"><a href="#cb68-245" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-246"><a href="#cb68-246" aria-hidden="true" tabindex="-1"></a>Let's specify some priors.</span>
-<span id="cb68-247"><a href="#cb68-247" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-248"><a href="#cb68-248" aria-hidden="true" tabindex="-1"></a>$$</span>
-<span id="cb68-249"><a href="#cb68-249" aria-hidden="true" tabindex="-1"></a>h_i \sim N(\mu, \sigma)</span>
-<span id="cb68-250"><a href="#cb68-250" aria-hidden="true" tabindex="-1"></a>$$ {#eq-h_1}</span>
-<span id="cb68-251"><a href="#cb68-251" aria-hidden="true" tabindex="-1"></a>$$</span>
-<span id="cb68-252"><a href="#cb68-252" aria-hidden="true" tabindex="-1"></a>\mu \sim N(178, 20)</span>
-<span id="cb68-253"><a href="#cb68-253" aria-hidden="true" tabindex="-1"></a>$$ {#eq-mu}</span>
-<span id="cb68-254"><a href="#cb68-254" aria-hidden="true" tabindex="-1"></a>$$</span>
-<span id="cb68-255"><a href="#cb68-255" aria-hidden="true" tabindex="-1"></a>\sigma \sim U(0,50)</span>
-<span id="cb68-256"><a href="#cb68-256" aria-hidden="true" tabindex="-1"></a>$$ {#eq-sigma}</span>
-<span id="cb68-257"><a href="#cb68-257" aria-hidden="true" tabindex="-1"></a>Let's visualize these.</span>
-<span id="cb68-258"><a href="#cb68-258" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-261"><a href="#cb68-261" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-262"><a href="#cb68-262" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-mu</span></span>
-<span id="cb68-263"><a href="#cb68-263" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Plot of prior for mu"</span></span>
-<span id="cb68-264"><a href="#cb68-264" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-265"><a href="#cb68-265" aria-hidden="true" tabindex="-1"></a><span class="fu">curve</span>(<span class="fu">dnorm</span>(x, <span class="dv">178</span>, <span class="dv">20</span>), <span class="at">from =</span> <span class="dv">100</span>, <span class="at">to =</span> <span class="dv">250</span>)</span>
-<span id="cb68-266"><a href="#cb68-266" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-267"><a href="#cb68-267" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-270"><a href="#cb68-270" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-271"><a href="#cb68-271" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-sigma</span></span>
-<span id="cb68-272"><a href="#cb68-272" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-273"><a href="#cb68-273" aria-hidden="true" tabindex="-1"></a><span class="fu">curve</span>(<span class="fu">dunif</span>(x, <span class="dv">0</span>, <span class="dv">50</span>), <span class="at">from =</span> <span class="sc">-</span><span class="dv">10</span>, <span class="at">to =</span> <span class="dv">60</span>)</span>
-<span id="cb68-274"><a href="#cb68-274" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-275"><a href="#cb68-275" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-276"><a href="#cb68-276" aria-hidden="true" tabindex="-1"></a>Let's sample from this model and examine the prior predictive result.</span>
-<span id="cb68-277"><a href="#cb68-277" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-280"><a href="#cb68-280" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-281"><a href="#cb68-281" aria-hidden="true" tabindex="-1"></a>sample_mu <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, <span class="dv">178</span>, <span class="dv">20</span>)</span>
-<span id="cb68-282"><a href="#cb68-282" aria-hidden="true" tabindex="-1"></a>sample_sigma <span class="ot">&lt;-</span> <span class="fu">runif</span>(<span class="fl">1e4</span>, <span class="dv">0</span>, <span class="dv">50</span>)</span>
-<span id="cb68-283"><a href="#cb68-283" aria-hidden="true" tabindex="-1"></a>prior_h <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, sample_mu, sample_sigma)</span>
-<span id="cb68-284"><a href="#cb68-284" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-285"><a href="#cb68-285" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-286"><a href="#cb68-286" aria-hidden="true" tabindex="-1"></a>Then we visualize the prior predictive distribution for height.</span>
-<span id="cb68-287"><a href="#cb68-287" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-290"><a href="#cb68-290" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-291"><a href="#cb68-291" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-h-prior</span></span>
-<span id="cb68-292"><a href="#cb68-292" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Prior predictive distribution for height"</span></span>
-<span id="cb68-293"><a href="#cb68-293" aria-hidden="true" tabindex="-1"></a><span class="co">#| </span></span>
-<span id="cb68-294"><a href="#cb68-294" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(prior_h)</span>
-<span id="cb68-295"><a href="#cb68-295" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-296"><a href="#cb68-296" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-297"><a href="#cb68-297" aria-hidden="true" tabindex="-1"></a>What are the effects of a wider spread for $\mu$?</span>
-<span id="cb68-298"><a href="#cb68-298" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-301"><a href="#cb68-301" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-302"><a href="#cb68-302" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-h-prior-wide</span></span>
-<span id="cb68-303"><a href="#cb68-303" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Prior predictive distribution for mu with a much larger value for sigma. R code 4.15"</span></span>
-<span id="cb68-304"><a href="#cb68-304" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-305"><a href="#cb68-305" aria-hidden="true" tabindex="-1"></a>sample_mu <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, <span class="dv">178</span>, <span class="dv">100</span>)</span>
-<span id="cb68-306"><a href="#cb68-306" aria-hidden="true" tabindex="-1"></a>prior_h_wide <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, sample_mu, sample_sigma)</span>
-<span id="cb68-307"><a href="#cb68-307" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(prior_h_wide)</span>
-<span id="cb68-308"><a href="#cb68-308" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-309"><a href="#cb68-309" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-310"><a href="#cb68-310" aria-hidden="true" tabindex="-1"></a>That's craziness, craziness! Heights can't be less than zero!</span>
-<span id="cb68-311"><a href="#cb68-311" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-312"><a href="#cb68-312" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.3</span></span>
-<span id="cb68-313"><a href="#cb68-313" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-316"><a href="#cb68-316" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-317"><a href="#cb68-317" aria-hidden="true" tabindex="-1"></a>mu.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">150</span>, <span class="at">to =</span> <span class="dv">160</span>, <span class="at">length.out =</span> <span class="dv">100</span>)</span>
-<span id="cb68-318"><a href="#cb68-318" aria-hidden="true" tabindex="-1"></a>sigma.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">7</span>, <span class="at">to =</span> <span class="dv">9</span>, <span class="at">length.out =</span> <span class="dv">100</span>)</span>
-<span id="cb68-319"><a href="#cb68-319" aria-hidden="true" tabindex="-1"></a>post <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">mu =</span> mu.list, <span class="at">sigma =</span> sigma.list)</span>
-<span id="cb68-320"><a href="#cb68-320" aria-hidden="true" tabindex="-1"></a>post<span class="sc">$</span>LL <span class="ot">&lt;-</span> <span class="fu">sapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post), <span class="cf">function</span>(i) {</span>
-<span id="cb68-321"><a href="#cb68-321" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(<span class="fu">dnorm</span>(adults<span class="sc">$</span>height, post<span class="sc">$</span>mu[i], post<span class="sc">$</span>sigma[i], <span class="at">log =</span> <span class="cn">TRUE</span>))</span>
-<span id="cb68-322"><a href="#cb68-322" aria-hidden="true" tabindex="-1"></a>})</span>
-<span id="cb68-323"><a href="#cb68-323" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-324"><a href="#cb68-324" aria-hidden="true" tabindex="-1"></a>post<span class="sc">$</span>prod <span class="ot">&lt;-</span> post<span class="sc">$</span>LL <span class="sc">+</span></span>
-<span id="cb68-325"><a href="#cb68-325" aria-hidden="true" tabindex="-1"></a>  <span class="fu">dnorm</span>(post<span class="sc">$</span>mu, <span class="dv">178</span>, <span class="dv">20</span>, <span class="cn">TRUE</span>) <span class="sc">+</span></span>
-<span id="cb68-326"><a href="#cb68-326" aria-hidden="true" tabindex="-1"></a>  <span class="fu">dunif</span>(post<span class="sc">$</span>sigma, <span class="dv">0</span>, <span class="dv">50</span>, <span class="cn">TRUE</span>)</span>
-<span id="cb68-327"><a href="#cb68-327" aria-hidden="true" tabindex="-1"></a>post<span class="sc">$</span>prob <span class="ot">&lt;-</span> <span class="fu">exp</span>(post<span class="sc">$</span>prod <span class="sc">-</span> <span class="fu">max</span>(post<span class="sc">$</span>prod))</span>
-<span id="cb68-328"><a href="#cb68-328" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-329"><a href="#cb68-329" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-332"><a href="#cb68-332" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-333"><a href="#cb68-333" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-contour-posterior</span></span>
-<span id="cb68-334"><a href="#cb68-334" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Contour plot of posterior from R code 4.17"</span></span>
-<span id="cb68-335"><a href="#cb68-335" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-336"><a href="#cb68-336" aria-hidden="true" tabindex="-1"></a><span class="fu">contour_xyz</span>(post<span class="sc">$</span>mu, post<span class="sc">$</span>sigma, post<span class="sc">$</span>prob)</span>
-<span id="cb68-337"><a href="#cb68-337" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-338"><a href="#cb68-338" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-339"><a href="#cb68-339" aria-hidden="true" tabindex="-1"></a>This is as good a stopping point as any. 2026-11-28-0754.</span>
-<span id="cb68-340"><a href="#cb68-340" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-341"><a href="#cb68-341" aria-hidden="true" tabindex="-1"></a>Pick up work on 2026-12-09-0729.</span>
-<span id="cb68-342"><a href="#cb68-342" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-343"><a href="#cb68-343" aria-hidden="true" tabindex="-1"></a>Plotting the heatmap on p. 65.</span>
-<span id="cb68-344"><a href="#cb68-344" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-345"><a href="#cb68-345" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-348"><a href="#cb68-348" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-349"><a href="#cb68-349" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-heatmap-posterior</span></span>
-<span id="cb68-350"><a href="#cb68-350" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Heatmap of posterior distribution from R Code 4.18 on p. 85"</span></span>
-<span id="cb68-351"><a href="#cb68-351" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-352"><a href="#cb68-352" aria-hidden="true" tabindex="-1"></a><span class="fu">image_xyz</span>(post<span class="sc">$</span>mu, post<span class="sc">$</span>sigma, post<span class="sc">$</span>prob)</span>
-<span id="cb68-353"><a href="#cb68-353" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-354"><a href="#cb68-354" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-355"><a href="#cb68-355" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.4</span></span>
-<span id="cb68-356"><a href="#cb68-356" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-357"><a href="#cb68-357" aria-hidden="true" tabindex="-1"></a>Let's sample the posterior.</span>
-<span id="cb68-358"><a href="#cb68-358" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-361"><a href="#cb68-361" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-362"><a href="#cb68-362" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.19</span></span>
-<span id="cb68-363"><a href="#cb68-363" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-364"><a href="#cb68-364" aria-hidden="true" tabindex="-1"></a>sample.rows <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post), <span class="at">size =</span> <span class="fl">1e4</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> post<span class="sc">$</span>prob)</span>
-<span id="cb68-365"><a href="#cb68-365" aria-hidden="true" tabindex="-1"></a>sample.mu <span class="ot">&lt;-</span> post<span class="sc">$</span>mu[sample.rows]</span>
-<span id="cb68-366"><a href="#cb68-366" aria-hidden="true" tabindex="-1"></a>sample.sigma <span class="ot">&lt;-</span> post<span class="sc">$</span>sigma[sample.rows]</span>
-<span id="cb68-367"><a href="#cb68-367" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-368"><a href="#cb68-368" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-369"><a href="#cb68-369" aria-hidden="true" tabindex="-1"></a>Then plot the sample.</span>
-<span id="cb68-370"><a href="#cb68-370" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-373"><a href="#cb68-373" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-374"><a href="#cb68-374" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.20</span></span>
-<span id="cb68-375"><a href="#cb68-375" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-376"><a href="#cb68-376" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(sample.mu, sample.sigma, <span class="at">cex =</span> <span class="fl">0.5</span>, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="fu">col.alpha</span>(rangi2, <span class="fl">0.1</span>))</span>
-<span id="cb68-377"><a href="#cb68-377" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-378"><a href="#cb68-378" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-379"><a href="#cb68-379" aria-hidden="true" tabindex="-1"></a>We can also describe the samples statistically.</span>
-<span id="cb68-380"><a href="#cb68-380" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-383"><a href="#cb68-383" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-384"><a href="#cb68-384" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.21-22</span></span>
-<span id="cb68-385"><a href="#cb68-385" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-386"><a href="#cb68-386" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(sample.mu)</span>
-<span id="cb68-387"><a href="#cb68-387" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(sample.sigma)</span>
-<span id="cb68-388"><a href="#cb68-388" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-389"><a href="#cb68-389" aria-hidden="true" tabindex="-1"></a><span class="fu">PI</span>(sample.mu)</span>
-<span id="cb68-390"><a href="#cb68-390" aria-hidden="true" tabindex="-1"></a><span class="fu">PI</span>(sample.sigma)</span>
-<span id="cb68-391"><a href="#cb68-391" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-392"><a href="#cb68-392" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-393"><a href="#cb68-393" aria-hidden="true" tabindex="-1"></a>Let's next sample *n*=20 heights.</span>
-<span id="cb68-394"><a href="#cb68-394" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-395"><a href="#cb68-395" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
-<span id="cb68-396"><a href="#cb68-396" aria-hidden="true" tabindex="-1"></a>Beware changing variable names!</span>
-<span id="cb68-397"><a href="#cb68-397" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-398"><a href="#cb68-398" aria-hidden="true" tabindex="-1"></a>I changed <span class="in">`d2`</span> to <span class="in">`adults`</span> above.</span>
-<span id="cb68-399"><a href="#cb68-399" aria-hidden="true" tabindex="-1"></a>So, I have to modify the code in @lst-code-4.23 to make it compatible with the original.</span>
-<span id="cb68-400"><a href="#cb68-400" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb68-401"><a href="#cb68-401" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-404"><a href="#cb68-404" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-405"><a href="#cb68-405" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.23</span></span>
-<span id="cb68-406"><a href="#cb68-406" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-407"><a href="#cb68-407" aria-hidden="true" tabindex="-1"></a>d3 <span class="ot">&lt;-</span> <span class="fu">sample</span>(adults<span class="sc">$</span>height, <span class="at">size =</span> <span class="dv">20</span>)</span>
-<span id="cb68-408"><a href="#cb68-408" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-409"><a href="#cb68-409" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-410"><a href="#cb68-410" aria-hidden="true" tabindex="-1"></a>Now, we estimate the posterior and plot it.</span>
-<span id="cb68-411"><a href="#cb68-411" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-414"><a href="#cb68-414" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-415"><a href="#cb68-415" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.24</span></span>
-<span id="cb68-416"><a href="#cb68-416" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-417"><a href="#cb68-417" aria-hidden="true" tabindex="-1"></a>mu.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">150</span>, <span class="at">to =</span> <span class="dv">170</span>, <span class="at">length.out =</span> <span class="dv">200</span>)</span>
-<span id="cb68-418"><a href="#cb68-418" aria-hidden="true" tabindex="-1"></a>sigma.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">4</span>, <span class="at">to =</span> <span class="dv">20</span>, <span class="at">length.out =</span> <span class="dv">200</span>)</span>
-<span id="cb68-419"><a href="#cb68-419" aria-hidden="true" tabindex="-1"></a>post2 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">mu =</span> mu.list, <span class="at">sigma =</span> sigma.list)</span>
-<span id="cb68-420"><a href="#cb68-420" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-421"><a href="#cb68-421" aria-hidden="true" tabindex="-1"></a>post2<span class="sc">$</span>LL <span class="ot">&lt;-</span> <span class="fu">sapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post2), <span class="cf">function</span>(i) <span class="fu">sum</span>(<span class="fu">dnorm</span>(d3, <span class="at">mean =</span> post2<span class="sc">$</span>mu[i], <span class="at">sd =</span> post2<span class="sc">$</span>sigma[i], <span class="at">log =</span> <span class="cn">TRUE</span>)))</span>
-<span id="cb68-422"><a href="#cb68-422" aria-hidden="true" tabindex="-1"></a>post2<span class="sc">$</span>prod <span class="ot">&lt;-</span> post2<span class="sc">$</span>LL <span class="sc">+</span> <span class="fu">dnorm</span>(post2<span class="sc">$</span>mu, <span class="dv">178</span>, <span class="dv">20</span>, <span class="at">log =</span> <span class="cn">TRUE</span>) <span class="sc">+</span> <span class="fu">dunif</span>(post2<span class="sc">$</span>sigma, <span class="dv">0</span>, <span class="dv">50</span>, <span class="at">log =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb68-423"><a href="#cb68-423" aria-hidden="true" tabindex="-1"></a>post2<span class="sc">$</span>prob <span class="ot">&lt;-</span> <span class="fu">exp</span>(post2<span class="sc">$</span>prod <span class="sc">-</span> <span class="fu">max</span>(post2<span class="sc">$</span>prod))</span>
-<span id="cb68-424"><a href="#cb68-424" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-425"><a href="#cb68-425" aria-hidden="true" tabindex="-1"></a>sample2.rows <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post2), <span class="at">size =</span> <span class="fl">1e4</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb68-426"><a href="#cb68-426" aria-hidden="true" tabindex="-1"></a>sample2.mu <span class="ot">&lt;-</span> post2<span class="sc">$</span>mu[sample2.rows]</span>
-<span id="cb68-427"><a href="#cb68-427" aria-hidden="true" tabindex="-1"></a>sample2.sigma <span class="ot">&lt;-</span> post2<span class="sc">$</span>sigma[sample2.rows]</span>
-<span id="cb68-428"><a href="#cb68-428" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-429"><a href="#cb68-429" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-432"><a href="#cb68-432" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-433"><a href="#cb68-433" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-code-4.24</span></span>
-<span id="cb68-434"><a href="#cb68-434" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-435"><a href="#cb68-435" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(sample2.mu, sample2.sigma, <span class="at">cex =</span> <span class="fl">0.5</span>, <span class="at">col =</span> <span class="fu">col.alpha</span>(rangi2, <span class="fl">0.1</span>), <span class="at">xlab =</span> <span class="st">"mu"</span>, <span class="at">ylab =</span> <span class="st">"sigma"</span>, <span class="at">pch =</span> <span class="dv">16</span>)</span>
-<span id="cb68-436"><a href="#cb68-436" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-437"><a href="#cb68-437" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-440"><a href="#cb68-440" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-441"><a href="#cb68-441" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-code-4.25</span></span>
-<span id="cb68-442"><a href="#cb68-442" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(sample2.sigma, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb68-443"><a href="#cb68-443" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-444"><a href="#cb68-444" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-445"><a href="#cb68-445" aria-hidden="true" tabindex="-1"></a>Stop now. 2026-12-09-0804.</span>
-<span id="cb68-446"><a href="#cb68-446" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-447"><a href="#cb68-447" aria-hidden="true" tabindex="-1"></a>Start again. 2026-12-09-2006</span>
-<span id="cb68-448"><a href="#cb68-448" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-451"><a href="#cb68-451" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-452"><a href="#cb68-452" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.26</span></span>
-<span id="cb68-453"><a href="#cb68-453" aria-hidden="true" tabindex="-1"></a>d2 <span class="ot">&lt;-</span> adults</span>
-<span id="cb68-454"><a href="#cb68-454" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-455"><a href="#cb68-455" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-456"><a href="#cb68-456" aria-hidden="true" tabindex="-1"></a>Specify the model in preparation for using <span class="in">`quap`</span>.</span>
-<span id="cb68-457"><a href="#cb68-457" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-460"><a href="#cb68-460" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-461"><a href="#cb68-461" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.27</span></span>
-<span id="cb68-462"><a href="#cb68-462" aria-hidden="true" tabindex="-1"></a>flist <span class="ot">&lt;-</span> <span class="fu">alist</span>(</span>
-<span id="cb68-463"><a href="#cb68-463" aria-hidden="true" tabindex="-1"></a>  height <span class="sc">~</span> <span class="fu">dnorm</span>(mu, sigma),</span>
-<span id="cb68-464"><a href="#cb68-464" aria-hidden="true" tabindex="-1"></a>  mu <span class="sc">~</span> <span class="fu">dnorm</span>(<span class="dv">178</span>, <span class="dv">20</span>),</span>
-<span id="cb68-465"><a href="#cb68-465" aria-hidden="true" tabindex="-1"></a>  sigma <span class="sc">~</span> <span class="fu">dunif</span>(<span class="dv">0</span>, <span class="dv">50</span>)</span>
-<span id="cb68-466"><a href="#cb68-466" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb68-467"><a href="#cb68-467" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-468"><a href="#cb68-468" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-471"><a href="#cb68-471" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-472"><a href="#cb68-472" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.28</span></span>
-<span id="cb68-473"><a href="#cb68-473" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-474"><a href="#cb68-474" aria-hidden="true" tabindex="-1"></a>m4<span class="fl">.1</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(flist, <span class="at">data =</span> d2)</span>
-<span id="cb68-475"><a href="#cb68-475" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-476"><a href="#cb68-476" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-479"><a href="#cb68-479" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-480"><a href="#cb68-480" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.29</span></span>
-<span id="cb68-481"><a href="#cb68-481" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-482"><a href="#cb68-482" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4<span class="fl">.1</span>)</span>
-<span id="cb68-483"><a href="#cb68-483" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-484"><a href="#cb68-484" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-485"><a href="#cb68-485" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
-<span id="cb68-486"><a href="#cb68-486" aria-hidden="true" tabindex="-1"></a><span class="fu">## Mind your parameters</span></span>
-<span id="cb68-487"><a href="#cb68-487" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-488"><a href="#cb68-488" aria-hidden="true" tabindex="-1"></a>When I first ran @lst-code-4.28, I got an error message.</span>
-<span id="cb68-489"><a href="#cb68-489" aria-hidden="true" tabindex="-1"></a>In looking again carefully, I had set the maximum value for sigma to 1, clearly an error.</span>
-<span id="cb68-490"><a href="#cb68-490" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb68-491"><a href="#cb68-491" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-492"><a href="#cb68-492" aria-hidden="true" tabindex="-1"></a>Picking good starting values is virtuous.</span>
-<span id="cb68-493"><a href="#cb68-493" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-496"><a href="#cb68-496" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-497"><a href="#cb68-497" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.30</span></span>
-<span id="cb68-498"><a href="#cb68-498" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-499"><a href="#cb68-499" aria-hidden="true" tabindex="-1"></a>start <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
-<span id="cb68-500"><a href="#cb68-500" aria-hidden="true" tabindex="-1"></a>  <span class="at">mu =</span> <span class="fu">mean</span>(d2<span class="sc">$</span>height),</span>
-<span id="cb68-501"><a href="#cb68-501" aria-hidden="true" tabindex="-1"></a>  <span class="at">sigma =</span> <span class="fu">sd</span>(d2<span class="sc">$</span>height)</span>
-<span id="cb68-502"><a href="#cb68-502" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb68-503"><a href="#cb68-503" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-504"><a href="#cb68-504" aria-hidden="true" tabindex="-1"></a>m4<span class="fl">.2</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(flist, <span class="at">data =</span> d2, <span class="at">start =</span> start)</span>
-<span id="cb68-505"><a href="#cb68-505" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-506"><a href="#cb68-506" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4<span class="fl">.2</span>)</span>
-<span id="cb68-507"><a href="#cb68-507" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-508"><a href="#cb68-508" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-509"><a href="#cb68-509" aria-hidden="true" tabindex="-1"></a>Let's examine the effect of a narrow prior for $\mu$.</span>
-<span id="cb68-510"><a href="#cb68-510" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-513"><a href="#cb68-513" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb68-514"><a href="#cb68-514" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.31</span></span>
-<span id="cb68-515"><a href="#cb68-515" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-516"><a href="#cb68-516" aria-hidden="true" tabindex="-1"></a>m4.<span class="fl">2.1</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(<span class="at">flist =</span> <span class="fu">alist</span>(</span>
-<span id="cb68-517"><a href="#cb68-517" aria-hidden="true" tabindex="-1"></a>  height <span class="sc">~</span> <span class="fu">dnorm</span>(mu, sigma),</span>
-<span id="cb68-518"><a href="#cb68-518" aria-hidden="true" tabindex="-1"></a>  mu <span class="sc">~</span> <span class="fu">dnorm</span>(<span class="dv">178</span>, <span class="fl">0.1</span>),</span>
-<span id="cb68-519"><a href="#cb68-519" aria-hidden="true" tabindex="-1"></a>  sigma <span class="sc">~</span> <span class="fu">dunif</span>(<span class="dv">0</span>, <span class="dv">50</span>)),</span>
-<span id="cb68-520"><a href="#cb68-520" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> d2</span>
-<span id="cb68-521"><a href="#cb68-521" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb68-522"><a href="#cb68-522" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-523"><a href="#cb68-523" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4.<span class="fl">2.1</span>)</span>
-<span id="cb68-524"><a href="#cb68-524" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb68-525"><a href="#cb68-525" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-526"><a href="#cb68-526" aria-hidden="true" tabindex="-1"></a>Sure enough, the interval for $\mu$ is narrower, but the interval for $\sigma$ is wider.</span>
-<span id="cb68-527"><a href="#cb68-527" aria-hidden="true" tabindex="-1"></a>There's no free lunch.</span>
-<span id="cb68-528"><a href="#cb68-528" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-529"><a href="#cb68-529" aria-hidden="true" tabindex="-1"></a>Time to stop. 2026-12-09-2022.</span>
-<span id="cb68-530"><a href="#cb68-530" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb68-531"><a href="#cb68-531" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.6</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb94" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb94-1"><a href="#cb94-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb94-2"><a href="#cb94-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Chapter 4"</span></span>
+<span id="cb94-3"><a href="#cb94-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> html</span></span>
+<span id="cb94-4"><a href="#cb94-4" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb94-5"><a href="#cb94-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-6"><a href="#cb94-6" aria-hidden="true" tabindex="-1"></a><span class="fu">## About</span></span>
+<span id="cb94-7"><a href="#cb94-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-8"><a href="#cb94-8" aria-hidden="true" tabindex="-1"></a>This page summarizes work related to chapter 4 of *Statistical Rethinking* <span class="co">[</span><span class="ot">-@McElreath2020-fg</span><span class="co">]</span>.</span>
+<span id="cb94-9"><a href="#cb94-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-10"><a href="#cb94-10" aria-hidden="true" tabindex="-1"></a><span class="fu">## Setup</span></span>
+<span id="cb94-11"><a href="#cb94-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-12"><a href="#cb94-12" aria-hidden="true" tabindex="-1"></a>Source key libraries for more efficient and readable code.</span>
+<span id="cb94-13"><a href="#cb94-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-16"><a href="#cb94-16" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-17"><a href="#cb94-17" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(rethinking)</span>
+<span id="cb94-18"><a href="#cb94-18" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb94-19"><a href="#cb94-19" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb94-20"><a href="#cb94-20" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-21"><a href="#cb94-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-22"><a href="#cb94-22" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4.1</span></span>
+<span id="cb94-23"><a href="#cb94-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-26"><a href="#cb94-26" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-27"><a href="#cb94-27" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-hist-random-walk</span></span>
+<span id="cb94-28"><a href="#cb94-28" aria-hidden="true" tabindex="-1"></a>pos <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="at">n =</span> <span class="dv">1000</span>, <span class="fu">sum</span>(<span class="fu">runif</span>(<span class="at">n =</span> <span class="dv">16</span>, <span class="at">min =</span> <span class="sc">-</span><span class="dv">1</span>, <span class="at">max =</span> <span class="dv">1</span>)))</span>
+<span id="cb94-29"><a href="#cb94-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-30"><a href="#cb94-30" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(pos)</span>
+<span id="cb94-31"><a href="#cb94-31" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-32"><a href="#cb94-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-33"><a href="#cb94-33" aria-hidden="true" tabindex="-1"></a>To replicate Figure 4.2.</span>
+<span id="cb94-34"><a href="#cb94-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-37"><a href="#cb94-37" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-38"><a href="#cb94-38" aria-hidden="true" tabindex="-1"></a>rw <span class="ot">&lt;-</span> <span class="cf">function</span>(<span class="at">steps =</span> <span class="dv">1</span>, <span class="at">n =</span> <span class="dv">50</span>) {</span>
+<span id="cb94-39"><a href="#cb94-39" aria-hidden="true" tabindex="-1"></a>  df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">trajectory =</span> <span class="dv">1</span><span class="sc">:</span>n, <span class="at">step =</span> <span class="fu">rep</span>(<span class="dv">0</span>, n), <span class="at">pos =</span> <span class="fu">rep</span>(<span class="dv">0</span>, n))</span>
+<span id="cb94-40"><a href="#cb94-40" aria-hidden="true" tabindex="-1"></a>  this_df <span class="ot">&lt;-</span> df</span>
+<span id="cb94-41"><a href="#cb94-41" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>steps) {</span>
+<span id="cb94-42"><a href="#cb94-42" aria-hidden="true" tabindex="-1"></a>    new_pos <span class="ot">&lt;-</span> this_df<span class="sc">$</span>pos <span class="sc">+</span> <span class="fu">runif</span>(n, <span class="sc">-</span><span class="dv">1</span>, <span class="dv">1</span>)</span>
+<span id="cb94-43"><a href="#cb94-43" aria-hidden="true" tabindex="-1"></a>    this_df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">trajectory =</span> <span class="dv">1</span><span class="sc">:</span>n, <span class="at">step =</span> <span class="fu">rep</span>(i, n), <span class="at">pos =</span> new_pos)</span>
+<span id="cb94-44"><a href="#cb94-44" aria-hidden="true" tabindex="-1"></a>    df <span class="ot">&lt;-</span> <span class="fu">rbind</span>(df, this_df)</span>
+<span id="cb94-45"><a href="#cb94-45" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb94-46"><a href="#cb94-46" aria-hidden="true" tabindex="-1"></a>  df</span>
+<span id="cb94-47"><a href="#cb94-47" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb94-48"><a href="#cb94-48" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-49"><a href="#cb94-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-52"><a href="#cb94-52" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-53"><a href="#cb94-53" aria-hidden="true" tabindex="-1"></a>rw16 <span class="ot">&lt;-</span> <span class="fu">rw</span>(<span class="dv">16</span>)</span>
+<span id="cb94-54"><a href="#cb94-54" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-55"><a href="#cb94-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-58"><a href="#cb94-58" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-59"><a href="#cb94-59" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-random-walks</span></span>
+<span id="cb94-60"><a href="#cb94-60" aria-hidden="true" tabindex="-1"></a>rw16 <span class="sc">|&gt;</span></span>
+<span id="cb94-61"><a href="#cb94-61" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb94-62"><a href="#cb94-62" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">x =</span> step, <span class="at">y =</span> pos, <span class="at">group =</span> trajectory), <span class="at">alpha =</span> <span class="fl">0.2</span>)</span>
+<span id="cb94-63"><a href="#cb94-63" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-64"><a href="#cb94-64" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-67"><a href="#cb94-67" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-68"><a href="#cb94-68" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-hist-position</span></span>
+<span id="cb94-69"><a href="#cb94-69" aria-hidden="true" tabindex="-1"></a>rw16 <span class="sc">|&gt;</span></span>
+<span id="cb94-70"><a href="#cb94-70" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb94-71"><a href="#cb94-71" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(<span class="fu">aes</span>(<span class="at">x =</span> pos), <span class="at">bins =</span> <span class="dv">12</span>)</span>
+<span id="cb94-72"><a href="#cb94-72" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-73"><a href="#cb94-73" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-74"><a href="#cb94-74" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.1.2</span></span>
+<span id="cb94-75"><a href="#cb94-75" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-78"><a href="#cb94-78" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-79"><a href="#cb94-79" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.3</span></span>
+<span id="cb94-80"><a href="#cb94-80" aria-hidden="true" tabindex="-1"></a>growth <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="at">n =</span> <span class="dv">10000</span>, <span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, <span class="fl">0.2</span>)))</span>
+<span id="cb94-81"><a href="#cb94-81" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(growth, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb94-82"><a href="#cb94-82" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-83"><a href="#cb94-83" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-86"><a href="#cb94-86" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-87"><a href="#cb94-87" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.4</span></span>
+<span id="cb94-88"><a href="#cb94-88" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-89"><a href="#cb94-89" aria-hidden="true" tabindex="-1"></a>big <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="dv">10000</span>, <span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, <span class="fl">0.5</span>)))</span>
+<span id="cb94-90"><a href="#cb94-90" aria-hidden="true" tabindex="-1"></a>small <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="dv">10000</span>, <span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, .<span class="dv">01</span>)))</span>
+<span id="cb94-91"><a href="#cb94-91" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-92"><a href="#cb94-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-93"><a href="#cb94-93" aria-hidden="true" tabindex="-1"></a>::: {.panel-tabset}</span>
+<span id="cb94-94"><a href="#cb94-94" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-95"><a href="#cb94-95" aria-hidden="true" tabindex="-1"></a><span class="fu">## Big product</span></span>
+<span id="cb94-96"><a href="#cb94-96" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-99"><a href="#cb94-99" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-100"><a href="#cb94-100" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.4-big</span></span>
+<span id="cb94-101"><a href="#cb94-101" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-102"><a href="#cb94-102" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(big, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb94-103"><a href="#cb94-103" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-104"><a href="#cb94-104" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-105"><a href="#cb94-105" aria-hidden="true" tabindex="-1"></a><span class="fu">## Small product</span></span>
+<span id="cb94-106"><a href="#cb94-106" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-109"><a href="#cb94-109" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-110"><a href="#cb94-110" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.4-small</span></span>
+<span id="cb94-111"><a href="#cb94-111" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-112"><a href="#cb94-112" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(small, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb94-113"><a href="#cb94-113" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-114"><a href="#cb94-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-115"><a href="#cb94-115" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb94-116"><a href="#cb94-116" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-117"><a href="#cb94-117" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.1.3</span></span>
+<span id="cb94-118"><a href="#cb94-118" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-121"><a href="#cb94-121" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-122"><a href="#cb94-122" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-prod-4.5-log</span></span>
+<span id="cb94-123"><a href="#cb94-123" aria-hidden="true" tabindex="-1"></a>log.big <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="dv">10000</span>, <span class="fu">log</span>(<span class="fu">prod</span>(<span class="dv">1</span> <span class="sc">+</span> <span class="fu">runif</span>(<span class="dv">12</span>, <span class="dv">0</span>, <span class="fl">0.5</span>))))</span>
+<span id="cb94-124"><a href="#cb94-124" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(log.big, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb94-125"><a href="#cb94-125" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-126"><a href="#cb94-126" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-127"><a href="#cb94-127" aria-hidden="true" tabindex="-1"></a>So, the log product is nearly Gaussian.</span>
+<span id="cb94-128"><a href="#cb94-128" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-129"><a href="#cb94-129" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.1.4</span></span>
+<span id="cb94-130"><a href="#cb94-130" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-131"><a href="#cb94-131" aria-hidden="true" tabindex="-1"></a>Merely as an exercise to practice LaTex, here is the equation on p. 76:</span>
+<span id="cb94-132"><a href="#cb94-132" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-133"><a href="#cb94-133" aria-hidden="true" tabindex="-1"></a>$$p(y|\mu,\sigma)=\frac{1}{\sqrt{2\pi\sigma^2}}exp(-\frac{(y-\mu)^2}{2\sigma^2})$$</span>
+<span id="cb94-134"><a href="#cb94-134" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-135"><a href="#cb94-135" aria-hidden="true" tabindex="-1"></a>Let's also try the $\tau$ version:</span>
+<span id="cb94-136"><a href="#cb94-136" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-137"><a href="#cb94-137" aria-hidden="true" tabindex="-1"></a>$$p(y|\mu,\tau)=\sqrt{\frac{\tau}{2\pi}}exp(-\frac{1}{2}\tau(y-\mu)^2)$$</span>
+<span id="cb94-138"><a href="#cb94-138" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-139"><a href="#cb94-139" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4.2</span></span>
+<span id="cb94-140"><a href="#cb94-140" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-141"><a href="#cb94-141" aria-hidden="true" tabindex="-1"></a>For my own amusement I decided to create a function around *R code 4.6*.</span>
+<span id="cb94-142"><a href="#cb94-142" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-145"><a href="#cb94-145" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-146"><a href="#cb94-146" aria-hidden="true" tabindex="-1"></a>earth_water <span class="ot">&lt;-</span> <span class="cf">function</span>(<span class="at">w =</span> <span class="dv">6</span>, <span class="at">n =</span> <span class="dv">9</span>, <span class="at">l =</span> <span class="dv">100</span>) {</span>
+<span id="cb94-147"><a href="#cb94-147" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">is.number</span>(w)</span>
+<span id="cb94-148"><a href="#cb94-148" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">is.number</span>(n)</span>
+<span id="cb94-149"><a href="#cb94-149" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">is.number</span>(l)</span>
+<span id="cb94-150"><a href="#cb94-150" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(w <span class="sc">&gt;=</span> <span class="dv">0</span>)</span>
+<span id="cb94-151"><a href="#cb94-151" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(n <span class="sc">&gt;</span> <span class="dv">0</span>)</span>
+<span id="cb94-152"><a href="#cb94-152" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(n <span class="sc">&gt;=</span> w)</span>
+<span id="cb94-153"><a href="#cb94-153" aria-hidden="true" tabindex="-1"></a>  assertthat<span class="sc">::</span><span class="fu">assert_that</span>(l <span class="sc">&gt;</span> <span class="dv">0</span>)</span>
+<span id="cb94-154"><a href="#cb94-154" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-155"><a href="#cb94-155" aria-hidden="true" tabindex="-1"></a>  p_grid <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">0</span>, <span class="at">to =</span> <span class="dv">1</span>, <span class="at">length.out =</span> l)</span>
+<span id="cb94-156"><a href="#cb94-156" aria-hidden="true" tabindex="-1"></a>  posterior <span class="ot">&lt;-</span> <span class="fu">dbinom</span>(w, n, p_grid) <span class="sc">*</span> <span class="fu">dunif</span>(p_grid, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb94-157"><a href="#cb94-157" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-158"><a href="#cb94-158" aria-hidden="true" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">p =</span> p_grid, <span class="at">post =</span> posterior <span class="sc">/</span> <span class="fu">sum</span>(posterior))</span>
+<span id="cb94-159"><a href="#cb94-159" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb94-160"><a href="#cb94-160" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-161"><a href="#cb94-161" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-162"><a href="#cb94-162" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4.3 Gaussian model of height</span></span>
+<span id="cb94-163"><a href="#cb94-163" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-164"><a href="#cb94-164" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.1</span></span>
+<span id="cb94-165"><a href="#cb94-165" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-168"><a href="#cb94-168" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-169"><a href="#cb94-169" aria-hidden="true" tabindex="-1"></a><span class="fu">data</span>(Howell1)</span>
+<span id="cb94-170"><a href="#cb94-170" aria-hidden="true" tabindex="-1"></a>d <span class="ot">&lt;-</span> Howell1</span>
+<span id="cb94-171"><a href="#cb94-171" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(d)</span>
+<span id="cb94-172"><a href="#cb94-172" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-173"><a href="#cb94-173" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-176"><a href="#cb94-176" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-177"><a href="#cb94-177" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(d)</span>
+<span id="cb94-178"><a href="#cb94-178" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-179"><a href="#cb94-179" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-180"><a href="#cb94-180" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
+<span id="cb94-181"><a href="#cb94-181" aria-hidden="true" tabindex="-1"></a><span class="fu">## Nice summary function!</span></span>
+<span id="cb94-182"><a href="#cb94-182" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-183"><a href="#cb94-183" aria-hidden="true" tabindex="-1"></a>The <span class="in">`precis()`</span> function does a nice job.</span>
+<span id="cb94-184"><a href="#cb94-184" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb94-185"><a href="#cb94-185" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-186"><a href="#cb94-186" aria-hidden="true" tabindex="-1"></a>I'm going to take a visualize-first strategy here.</span>
+<span id="cb94-187"><a href="#cb94-187" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-188"><a href="#cb94-188" aria-hidden="true" tabindex="-1"></a>::: {.panel-tabset}</span>
+<span id="cb94-189"><a href="#cb94-189" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-190"><a href="#cb94-190" aria-hidden="true" tabindex="-1"></a><span class="fu">## Height by weight</span></span>
+<span id="cb94-191"><a href="#cb94-191" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-194"><a href="#cb94-194" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-195"><a href="#cb94-195" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-howell1-height-weight</span></span>
+<span id="cb94-196"><a href="#cb94-196" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-197"><a href="#cb94-197" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
+<span id="cb94-198"><a href="#cb94-198" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">sex =</span> <span class="fu">if_else</span>(male <span class="sc">==</span> <span class="dv">1</span>, <span class="st">"M"</span>, <span class="st">"F"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb94-199"><a href="#cb94-199" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb94-200"><a href="#cb94-200" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> weight, <span class="at">y =</span> height, <span class="at">color =</span> sex))</span>
+<span id="cb94-201"><a href="#cb94-201" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-202"><a href="#cb94-202" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-203"><a href="#cb94-203" aria-hidden="true" tabindex="-1"></a><span class="fu">## Height by age</span></span>
+<span id="cb94-204"><a href="#cb94-204" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-207"><a href="#cb94-207" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-208"><a href="#cb94-208" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-howell1-height-age</span></span>
+<span id="cb94-209"><a href="#cb94-209" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
+<span id="cb94-210"><a href="#cb94-210" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">sex =</span> <span class="fu">if_else</span>(male <span class="sc">==</span> <span class="dv">1</span>, <span class="st">"M"</span>, <span class="st">"F"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb94-211"><a href="#cb94-211" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb94-212"><a href="#cb94-212" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> height, <span class="at">color =</span> sex))</span>
+<span id="cb94-213"><a href="#cb94-213" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-214"><a href="#cb94-214" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-215"><a href="#cb94-215" aria-hidden="true" tabindex="-1"></a><span class="fu">## Weight by age</span></span>
+<span id="cb94-216"><a href="#cb94-216" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-219"><a href="#cb94-219" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-220"><a href="#cb94-220" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-howell1-weight-age</span></span>
+<span id="cb94-221"><a href="#cb94-221" aria-hidden="true" tabindex="-1"></a>d <span class="sc">|&gt;</span></span>
+<span id="cb94-222"><a href="#cb94-222" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">sex =</span> <span class="fu">if_else</span>(male <span class="sc">==</span> <span class="dv">1</span>, <span class="st">"M"</span>, <span class="st">"F"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb94-223"><a href="#cb94-223" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb94-224"><a href="#cb94-224" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> age, <span class="at">y =</span> weight, <span class="at">color =</span> sex))</span>
+<span id="cb94-225"><a href="#cb94-225" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-226"><a href="#cb94-226" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-227"><a href="#cb94-227" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb94-228"><a href="#cb94-228" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-229"><a href="#cb94-229" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-230"><a href="#cb94-230" aria-hidden="true" tabindex="-1"></a>Based on these figures, I believe the following:</span>
+<span id="cb94-231"><a href="#cb94-231" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-232"><a href="#cb94-232" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>There is a curvilinear relationship between weight and height across age.</span>
+<span id="cb94-233"><a href="#cb94-233" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Both height and weight increase in people younger than 18-20, then asymptote.</span>
+<span id="cb94-234"><a href="#cb94-234" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Men are taller than women for a given weight.</span>
+<span id="cb94-235"><a href="#cb94-235" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-236"><a href="#cb94-236" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.2</span></span>
+<span id="cb94-237"><a href="#cb94-237" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-238"><a href="#cb94-238" aria-hidden="true" tabindex="-1"></a>Returning to the text, the model specified focuses on adults.</span>
+<span id="cb94-239"><a href="#cb94-239" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-242"><a href="#cb94-242" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-243"><a href="#cb94-243" aria-hidden="true" tabindex="-1"></a>adults <span class="ot">&lt;-</span> d[d<span class="sc">$</span>age <span class="sc">&gt;=</span> <span class="dv">18</span>, ]</span>
+<span id="cb94-244"><a href="#cb94-244" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-245"><a href="#cb94-245" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-246"><a href="#cb94-246" aria-hidden="true" tabindex="-1"></a>Let's specify some priors.</span>
+<span id="cb94-247"><a href="#cb94-247" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-248"><a href="#cb94-248" aria-hidden="true" tabindex="-1"></a>$$</span>
+<span id="cb94-249"><a href="#cb94-249" aria-hidden="true" tabindex="-1"></a>h_i \sim N(\mu, \sigma)</span>
+<span id="cb94-250"><a href="#cb94-250" aria-hidden="true" tabindex="-1"></a>$$ {#eq-h_1}</span>
+<span id="cb94-251"><a href="#cb94-251" aria-hidden="true" tabindex="-1"></a>$$</span>
+<span id="cb94-252"><a href="#cb94-252" aria-hidden="true" tabindex="-1"></a>\mu \sim N(178, 20)</span>
+<span id="cb94-253"><a href="#cb94-253" aria-hidden="true" tabindex="-1"></a>$$ {#eq-mu}</span>
+<span id="cb94-254"><a href="#cb94-254" aria-hidden="true" tabindex="-1"></a>$$</span>
+<span id="cb94-255"><a href="#cb94-255" aria-hidden="true" tabindex="-1"></a>\sigma \sim U(0,50)</span>
+<span id="cb94-256"><a href="#cb94-256" aria-hidden="true" tabindex="-1"></a>$$ {#eq-sigma}</span>
+<span id="cb94-257"><a href="#cb94-257" aria-hidden="true" tabindex="-1"></a>Let's visualize these.</span>
+<span id="cb94-258"><a href="#cb94-258" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-261"><a href="#cb94-261" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-262"><a href="#cb94-262" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-mu</span></span>
+<span id="cb94-263"><a href="#cb94-263" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Plot of prior for mu"</span></span>
+<span id="cb94-264"><a href="#cb94-264" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-265"><a href="#cb94-265" aria-hidden="true" tabindex="-1"></a><span class="fu">curve</span>(<span class="fu">dnorm</span>(x, <span class="dv">178</span>, <span class="dv">20</span>), <span class="at">from =</span> <span class="dv">100</span>, <span class="at">to =</span> <span class="dv">250</span>)</span>
+<span id="cb94-266"><a href="#cb94-266" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-267"><a href="#cb94-267" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-270"><a href="#cb94-270" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-271"><a href="#cb94-271" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-sigma</span></span>
+<span id="cb94-272"><a href="#cb94-272" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-273"><a href="#cb94-273" aria-hidden="true" tabindex="-1"></a><span class="fu">curve</span>(<span class="fu">dunif</span>(x, <span class="dv">0</span>, <span class="dv">50</span>), <span class="at">from =</span> <span class="sc">-</span><span class="dv">10</span>, <span class="at">to =</span> <span class="dv">60</span>)</span>
+<span id="cb94-274"><a href="#cb94-274" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-275"><a href="#cb94-275" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-276"><a href="#cb94-276" aria-hidden="true" tabindex="-1"></a>Let's sample from this model and examine the prior predictive result.</span>
+<span id="cb94-277"><a href="#cb94-277" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-280"><a href="#cb94-280" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-281"><a href="#cb94-281" aria-hidden="true" tabindex="-1"></a>sample_mu <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, <span class="dv">178</span>, <span class="dv">20</span>)</span>
+<span id="cb94-282"><a href="#cb94-282" aria-hidden="true" tabindex="-1"></a>sample_sigma <span class="ot">&lt;-</span> <span class="fu">runif</span>(<span class="fl">1e4</span>, <span class="dv">0</span>, <span class="dv">50</span>)</span>
+<span id="cb94-283"><a href="#cb94-283" aria-hidden="true" tabindex="-1"></a>prior_h <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, sample_mu, sample_sigma)</span>
+<span id="cb94-284"><a href="#cb94-284" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-285"><a href="#cb94-285" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-286"><a href="#cb94-286" aria-hidden="true" tabindex="-1"></a>Then we visualize the prior predictive distribution for height.</span>
+<span id="cb94-287"><a href="#cb94-287" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-290"><a href="#cb94-290" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-291"><a href="#cb94-291" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-h-prior</span></span>
+<span id="cb94-292"><a href="#cb94-292" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Prior predictive distribution for height"</span></span>
+<span id="cb94-293"><a href="#cb94-293" aria-hidden="true" tabindex="-1"></a><span class="co">#| </span></span>
+<span id="cb94-294"><a href="#cb94-294" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(prior_h)</span>
+<span id="cb94-295"><a href="#cb94-295" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-296"><a href="#cb94-296" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-297"><a href="#cb94-297" aria-hidden="true" tabindex="-1"></a>What are the effects of a wider spread for $\mu$?</span>
+<span id="cb94-298"><a href="#cb94-298" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-301"><a href="#cb94-301" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-302"><a href="#cb94-302" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-h-prior-wide</span></span>
+<span id="cb94-303"><a href="#cb94-303" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Prior predictive distribution for mu with a much larger value for sigma. R code 4.15"</span></span>
+<span id="cb94-304"><a href="#cb94-304" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-305"><a href="#cb94-305" aria-hidden="true" tabindex="-1"></a>sample_mu <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, <span class="dv">178</span>, <span class="dv">100</span>)</span>
+<span id="cb94-306"><a href="#cb94-306" aria-hidden="true" tabindex="-1"></a>prior_h_wide <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fl">1e4</span>, sample_mu, sample_sigma)</span>
+<span id="cb94-307"><a href="#cb94-307" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(prior_h_wide)</span>
+<span id="cb94-308"><a href="#cb94-308" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-309"><a href="#cb94-309" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-310"><a href="#cb94-310" aria-hidden="true" tabindex="-1"></a>That's craziness, craziness! Heights can't be less than zero!</span>
+<span id="cb94-311"><a href="#cb94-311" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-312"><a href="#cb94-312" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.3</span></span>
+<span id="cb94-313"><a href="#cb94-313" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-316"><a href="#cb94-316" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-317"><a href="#cb94-317" aria-hidden="true" tabindex="-1"></a>mu.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">150</span>, <span class="at">to =</span> <span class="dv">160</span>, <span class="at">length.out =</span> <span class="dv">100</span>)</span>
+<span id="cb94-318"><a href="#cb94-318" aria-hidden="true" tabindex="-1"></a>sigma.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">7</span>, <span class="at">to =</span> <span class="dv">9</span>, <span class="at">length.out =</span> <span class="dv">100</span>)</span>
+<span id="cb94-319"><a href="#cb94-319" aria-hidden="true" tabindex="-1"></a>post <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">mu =</span> mu.list, <span class="at">sigma =</span> sigma.list)</span>
+<span id="cb94-320"><a href="#cb94-320" aria-hidden="true" tabindex="-1"></a>post<span class="sc">$</span>LL <span class="ot">&lt;-</span> <span class="fu">sapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post), <span class="cf">function</span>(i) {</span>
+<span id="cb94-321"><a href="#cb94-321" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(<span class="fu">dnorm</span>(adults<span class="sc">$</span>height, post<span class="sc">$</span>mu[i], post<span class="sc">$</span>sigma[i], <span class="at">log =</span> <span class="cn">TRUE</span>))</span>
+<span id="cb94-322"><a href="#cb94-322" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb94-323"><a href="#cb94-323" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-324"><a href="#cb94-324" aria-hidden="true" tabindex="-1"></a>post<span class="sc">$</span>prod <span class="ot">&lt;-</span> post<span class="sc">$</span>LL <span class="sc">+</span></span>
+<span id="cb94-325"><a href="#cb94-325" aria-hidden="true" tabindex="-1"></a>  <span class="fu">dnorm</span>(post<span class="sc">$</span>mu, <span class="dv">178</span>, <span class="dv">20</span>, <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb94-326"><a href="#cb94-326" aria-hidden="true" tabindex="-1"></a>  <span class="fu">dunif</span>(post<span class="sc">$</span>sigma, <span class="dv">0</span>, <span class="dv">50</span>, <span class="cn">TRUE</span>)</span>
+<span id="cb94-327"><a href="#cb94-327" aria-hidden="true" tabindex="-1"></a>post<span class="sc">$</span>prob <span class="ot">&lt;-</span> <span class="fu">exp</span>(post<span class="sc">$</span>prod <span class="sc">-</span> <span class="fu">max</span>(post<span class="sc">$</span>prod))</span>
+<span id="cb94-328"><a href="#cb94-328" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-329"><a href="#cb94-329" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-332"><a href="#cb94-332" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-333"><a href="#cb94-333" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-contour-posterior</span></span>
+<span id="cb94-334"><a href="#cb94-334" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Contour plot of posterior from R code 4.17"</span></span>
+<span id="cb94-335"><a href="#cb94-335" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-336"><a href="#cb94-336" aria-hidden="true" tabindex="-1"></a><span class="fu">contour_xyz</span>(post<span class="sc">$</span>mu, post<span class="sc">$</span>sigma, post<span class="sc">$</span>prob)</span>
+<span id="cb94-337"><a href="#cb94-337" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-338"><a href="#cb94-338" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-339"><a href="#cb94-339" aria-hidden="true" tabindex="-1"></a>This is as good a stopping point as any. 2026-11-28-0754.</span>
+<span id="cb94-340"><a href="#cb94-340" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-341"><a href="#cb94-341" aria-hidden="true" tabindex="-1"></a>Pick up work on 2026-12-09-0729.</span>
+<span id="cb94-342"><a href="#cb94-342" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-343"><a href="#cb94-343" aria-hidden="true" tabindex="-1"></a>Plotting the heatmap on p. 65.</span>
+<span id="cb94-344"><a href="#cb94-344" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-345"><a href="#cb94-345" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-348"><a href="#cb94-348" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-349"><a href="#cb94-349" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-heatmap-posterior</span></span>
+<span id="cb94-350"><a href="#cb94-350" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: "Heatmap of posterior distribution from R Code 4.18 on p. 85"</span></span>
+<span id="cb94-351"><a href="#cb94-351" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-352"><a href="#cb94-352" aria-hidden="true" tabindex="-1"></a><span class="fu">image_xyz</span>(post<span class="sc">$</span>mu, post<span class="sc">$</span>sigma, post<span class="sc">$</span>prob)</span>
+<span id="cb94-353"><a href="#cb94-353" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-354"><a href="#cb94-354" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-355"><a href="#cb94-355" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.4</span></span>
+<span id="cb94-356"><a href="#cb94-356" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-357"><a href="#cb94-357" aria-hidden="true" tabindex="-1"></a>Let's sample the posterior.</span>
+<span id="cb94-358"><a href="#cb94-358" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-361"><a href="#cb94-361" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-362"><a href="#cb94-362" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.19</span></span>
+<span id="cb94-363"><a href="#cb94-363" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-364"><a href="#cb94-364" aria-hidden="true" tabindex="-1"></a>sample.rows <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post), <span class="at">size =</span> <span class="fl">1e4</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> post<span class="sc">$</span>prob)</span>
+<span id="cb94-365"><a href="#cb94-365" aria-hidden="true" tabindex="-1"></a>sample.mu <span class="ot">&lt;-</span> post<span class="sc">$</span>mu[sample.rows]</span>
+<span id="cb94-366"><a href="#cb94-366" aria-hidden="true" tabindex="-1"></a>sample.sigma <span class="ot">&lt;-</span> post<span class="sc">$</span>sigma[sample.rows]</span>
+<span id="cb94-367"><a href="#cb94-367" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-368"><a href="#cb94-368" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-369"><a href="#cb94-369" aria-hidden="true" tabindex="-1"></a>Then plot the sample.</span>
+<span id="cb94-370"><a href="#cb94-370" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-373"><a href="#cb94-373" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-374"><a href="#cb94-374" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.20</span></span>
+<span id="cb94-375"><a href="#cb94-375" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-376"><a href="#cb94-376" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(sample.mu, sample.sigma, <span class="at">cex =</span> <span class="fl">0.5</span>, <span class="at">pch =</span> <span class="dv">16</span>, <span class="at">col =</span> <span class="fu">col.alpha</span>(rangi2, <span class="fl">0.1</span>))</span>
+<span id="cb94-377"><a href="#cb94-377" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-378"><a href="#cb94-378" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-379"><a href="#cb94-379" aria-hidden="true" tabindex="-1"></a>We can also describe the samples statistically.</span>
+<span id="cb94-380"><a href="#cb94-380" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-383"><a href="#cb94-383" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-384"><a href="#cb94-384" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.21-22</span></span>
+<span id="cb94-385"><a href="#cb94-385" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-386"><a href="#cb94-386" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(sample.mu)</span>
+<span id="cb94-387"><a href="#cb94-387" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(sample.sigma)</span>
+<span id="cb94-388"><a href="#cb94-388" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-389"><a href="#cb94-389" aria-hidden="true" tabindex="-1"></a><span class="fu">PI</span>(sample.mu)</span>
+<span id="cb94-390"><a href="#cb94-390" aria-hidden="true" tabindex="-1"></a><span class="fu">PI</span>(sample.sigma)</span>
+<span id="cb94-391"><a href="#cb94-391" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-392"><a href="#cb94-392" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-393"><a href="#cb94-393" aria-hidden="true" tabindex="-1"></a>Let's next sample *n*=20 heights.</span>
+<span id="cb94-394"><a href="#cb94-394" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-395"><a href="#cb94-395" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
+<span id="cb94-396"><a href="#cb94-396" aria-hidden="true" tabindex="-1"></a>Beware changing variable names!</span>
+<span id="cb94-397"><a href="#cb94-397" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-398"><a href="#cb94-398" aria-hidden="true" tabindex="-1"></a>I changed <span class="in">`d2`</span> to <span class="in">`adults`</span> above.</span>
+<span id="cb94-399"><a href="#cb94-399" aria-hidden="true" tabindex="-1"></a>So, I have to modify the code in @lst-r-code-4.23 to make it compatible with the original.</span>
+<span id="cb94-400"><a href="#cb94-400" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb94-401"><a href="#cb94-401" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-404"><a href="#cb94-404" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-405"><a href="#cb94-405" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.23</span></span>
+<span id="cb94-406"><a href="#cb94-406" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-407"><a href="#cb94-407" aria-hidden="true" tabindex="-1"></a>d3 <span class="ot">&lt;-</span> <span class="fu">sample</span>(adults<span class="sc">$</span>height, <span class="at">size =</span> <span class="dv">20</span>)</span>
+<span id="cb94-408"><a href="#cb94-408" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-409"><a href="#cb94-409" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-410"><a href="#cb94-410" aria-hidden="true" tabindex="-1"></a>Now, we estimate the posterior and plot it.</span>
+<span id="cb94-411"><a href="#cb94-411" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-414"><a href="#cb94-414" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-415"><a href="#cb94-415" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.24</span></span>
+<span id="cb94-416"><a href="#cb94-416" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-417"><a href="#cb94-417" aria-hidden="true" tabindex="-1"></a>mu.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">150</span>, <span class="at">to =</span> <span class="dv">170</span>, <span class="at">length.out =</span> <span class="dv">200</span>)</span>
+<span id="cb94-418"><a href="#cb94-418" aria-hidden="true" tabindex="-1"></a>sigma.list <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="at">from =</span> <span class="dv">4</span>, <span class="at">to =</span> <span class="dv">20</span>, <span class="at">length.out =</span> <span class="dv">200</span>)</span>
+<span id="cb94-419"><a href="#cb94-419" aria-hidden="true" tabindex="-1"></a>post2 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">mu =</span> mu.list, <span class="at">sigma =</span> sigma.list)</span>
+<span id="cb94-420"><a href="#cb94-420" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-421"><a href="#cb94-421" aria-hidden="true" tabindex="-1"></a>post2<span class="sc">$</span>LL <span class="ot">&lt;-</span> <span class="fu">sapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post2), <span class="cf">function</span>(i) <span class="fu">sum</span>(<span class="fu">dnorm</span>(d3, <span class="at">mean =</span> post2<span class="sc">$</span>mu[i], <span class="at">sd =</span> post2<span class="sc">$</span>sigma[i], <span class="at">log =</span> <span class="cn">TRUE</span>)))</span>
+<span id="cb94-422"><a href="#cb94-422" aria-hidden="true" tabindex="-1"></a>post2<span class="sc">$</span>prod <span class="ot">&lt;-</span> post2<span class="sc">$</span>LL <span class="sc">+</span> <span class="fu">dnorm</span>(post2<span class="sc">$</span>mu, <span class="dv">178</span>, <span class="dv">20</span>, <span class="at">log =</span> <span class="cn">TRUE</span>) <span class="sc">+</span> <span class="fu">dunif</span>(post2<span class="sc">$</span>sigma, <span class="dv">0</span>, <span class="dv">50</span>, <span class="at">log =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb94-423"><a href="#cb94-423" aria-hidden="true" tabindex="-1"></a>post2<span class="sc">$</span>prob <span class="ot">&lt;-</span> <span class="fu">exp</span>(post2<span class="sc">$</span>prod <span class="sc">-</span> <span class="fu">max</span>(post2<span class="sc">$</span>prod))</span>
+<span id="cb94-424"><a href="#cb94-424" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-425"><a href="#cb94-425" aria-hidden="true" tabindex="-1"></a>sample2.rows <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(post2), <span class="at">size =</span> <span class="fl">1e4</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb94-426"><a href="#cb94-426" aria-hidden="true" tabindex="-1"></a>sample2.mu <span class="ot">&lt;-</span> post2<span class="sc">$</span>mu[sample2.rows]</span>
+<span id="cb94-427"><a href="#cb94-427" aria-hidden="true" tabindex="-1"></a>sample2.sigma <span class="ot">&lt;-</span> post2<span class="sc">$</span>sigma[sample2.rows]</span>
+<span id="cb94-428"><a href="#cb94-428" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-429"><a href="#cb94-429" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-432"><a href="#cb94-432" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-433"><a href="#cb94-433" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-code-4.24</span></span>
+<span id="cb94-434"><a href="#cb94-434" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-435"><a href="#cb94-435" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(sample2.mu, sample2.sigma, <span class="at">cex =</span> <span class="fl">0.5</span>, <span class="at">col =</span> <span class="fu">col.alpha</span>(rangi2, <span class="fl">0.1</span>), <span class="at">xlab =</span> <span class="st">"mu"</span>, <span class="at">ylab =</span> <span class="st">"sigma"</span>, <span class="at">pch =</span> <span class="dv">16</span>)</span>
+<span id="cb94-436"><a href="#cb94-436" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-437"><a href="#cb94-437" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-440"><a href="#cb94-440" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-441"><a href="#cb94-441" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-code-4.25</span></span>
+<span id="cb94-442"><a href="#cb94-442" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(sample2.sigma, <span class="at">norm.comp =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb94-443"><a href="#cb94-443" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-444"><a href="#cb94-444" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-445"><a href="#cb94-445" aria-hidden="true" tabindex="-1"></a>Stop now. 2026-12-09-0804.</span>
+<span id="cb94-446"><a href="#cb94-446" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-447"><a href="#cb94-447" aria-hidden="true" tabindex="-1"></a>Start again. 2026-12-09-2006</span>
+<span id="cb94-448"><a href="#cb94-448" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-451"><a href="#cb94-451" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-452"><a href="#cb94-452" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.26</span></span>
+<span id="cb94-453"><a href="#cb94-453" aria-hidden="true" tabindex="-1"></a>d2 <span class="ot">&lt;-</span> adults</span>
+<span id="cb94-454"><a href="#cb94-454" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-455"><a href="#cb94-455" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-456"><a href="#cb94-456" aria-hidden="true" tabindex="-1"></a>Specify the model in preparation for using <span class="in">`quap`</span>.</span>
+<span id="cb94-457"><a href="#cb94-457" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-460"><a href="#cb94-460" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-461"><a href="#cb94-461" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.27</span></span>
+<span id="cb94-462"><a href="#cb94-462" aria-hidden="true" tabindex="-1"></a>flist <span class="ot">&lt;-</span> <span class="fu">alist</span>(</span>
+<span id="cb94-463"><a href="#cb94-463" aria-hidden="true" tabindex="-1"></a>  height <span class="sc">~</span> <span class="fu">dnorm</span>(mu, sigma),</span>
+<span id="cb94-464"><a href="#cb94-464" aria-hidden="true" tabindex="-1"></a>  mu <span class="sc">~</span> <span class="fu">dnorm</span>(<span class="dv">178</span>, <span class="dv">20</span>),</span>
+<span id="cb94-465"><a href="#cb94-465" aria-hidden="true" tabindex="-1"></a>  sigma <span class="sc">~</span> <span class="fu">dunif</span>(<span class="dv">0</span>, <span class="dv">50</span>)</span>
+<span id="cb94-466"><a href="#cb94-466" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb94-467"><a href="#cb94-467" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-468"><a href="#cb94-468" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-471"><a href="#cb94-471" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-472"><a href="#cb94-472" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.28</span></span>
+<span id="cb94-473"><a href="#cb94-473" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-474"><a href="#cb94-474" aria-hidden="true" tabindex="-1"></a>m4<span class="fl">.1</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(flist, <span class="at">data =</span> d2)</span>
+<span id="cb94-475"><a href="#cb94-475" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-476"><a href="#cb94-476" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-479"><a href="#cb94-479" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-480"><a href="#cb94-480" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.29</span></span>
+<span id="cb94-481"><a href="#cb94-481" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-482"><a href="#cb94-482" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4<span class="fl">.1</span>)</span>
+<span id="cb94-483"><a href="#cb94-483" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-484"><a href="#cb94-484" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-485"><a href="#cb94-485" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
+<span id="cb94-486"><a href="#cb94-486" aria-hidden="true" tabindex="-1"></a><span class="fu">## Mind your parameters</span></span>
+<span id="cb94-487"><a href="#cb94-487" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-488"><a href="#cb94-488" aria-hidden="true" tabindex="-1"></a>When I first ran @lst-r-code-4.28, I got an error message.</span>
+<span id="cb94-489"><a href="#cb94-489" aria-hidden="true" tabindex="-1"></a>In looking again carefully, I had set the maximum value for sigma to 1, clearly an error.</span>
+<span id="cb94-490"><a href="#cb94-490" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb94-491"><a href="#cb94-491" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-492"><a href="#cb94-492" aria-hidden="true" tabindex="-1"></a>Picking good starting values is virtuous.</span>
+<span id="cb94-493"><a href="#cb94-493" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-496"><a href="#cb94-496" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-497"><a href="#cb94-497" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.30</span></span>
+<span id="cb94-498"><a href="#cb94-498" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-499"><a href="#cb94-499" aria-hidden="true" tabindex="-1"></a>start <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb94-500"><a href="#cb94-500" aria-hidden="true" tabindex="-1"></a>  <span class="at">mu =</span> <span class="fu">mean</span>(d2<span class="sc">$</span>height),</span>
+<span id="cb94-501"><a href="#cb94-501" aria-hidden="true" tabindex="-1"></a>  <span class="at">sigma =</span> <span class="fu">sd</span>(d2<span class="sc">$</span>height)</span>
+<span id="cb94-502"><a href="#cb94-502" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb94-503"><a href="#cb94-503" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-504"><a href="#cb94-504" aria-hidden="true" tabindex="-1"></a>m4<span class="fl">.2</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(flist, <span class="at">data =</span> d2, <span class="at">start =</span> start)</span>
+<span id="cb94-505"><a href="#cb94-505" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-506"><a href="#cb94-506" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4<span class="fl">.2</span>)</span>
+<span id="cb94-507"><a href="#cb94-507" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-508"><a href="#cb94-508" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-509"><a href="#cb94-509" aria-hidden="true" tabindex="-1"></a>Let's examine the effect of a narrow prior for $\mu$.</span>
+<span id="cb94-510"><a href="#cb94-510" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-513"><a href="#cb94-513" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-514"><a href="#cb94-514" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-code-4.31</span></span>
+<span id="cb94-515"><a href="#cb94-515" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-516"><a href="#cb94-516" aria-hidden="true" tabindex="-1"></a>m4.<span class="fl">2.1</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(<span class="at">flist =</span> <span class="fu">alist</span>(</span>
+<span id="cb94-517"><a href="#cb94-517" aria-hidden="true" tabindex="-1"></a>  height <span class="sc">~</span> <span class="fu">dnorm</span>(mu, sigma),</span>
+<span id="cb94-518"><a href="#cb94-518" aria-hidden="true" tabindex="-1"></a>  mu <span class="sc">~</span> <span class="fu">dnorm</span>(<span class="dv">178</span>, <span class="fl">0.1</span>),</span>
+<span id="cb94-519"><a href="#cb94-519" aria-hidden="true" tabindex="-1"></a>  sigma <span class="sc">~</span> <span class="fu">dunif</span>(<span class="dv">0</span>, <span class="dv">50</span>)),</span>
+<span id="cb94-520"><a href="#cb94-520" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> d2</span>
+<span id="cb94-521"><a href="#cb94-521" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb94-522"><a href="#cb94-522" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-523"><a href="#cb94-523" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4.<span class="fl">2.1</span>)</span>
+<span id="cb94-524"><a href="#cb94-524" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-525"><a href="#cb94-525" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-526"><a href="#cb94-526" aria-hidden="true" tabindex="-1"></a>Sure enough, the interval for $\mu$ is narrower, but the interval for $\sigma$ is wider.</span>
+<span id="cb94-527"><a href="#cb94-527" aria-hidden="true" tabindex="-1"></a>There's no free lunch.</span>
+<span id="cb94-528"><a href="#cb94-528" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-529"><a href="#cb94-529" aria-hidden="true" tabindex="-1"></a>Time to stop. 2026-12-09-2022.</span>
+<span id="cb94-530"><a href="#cb94-530" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-531"><a href="#cb94-531" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.3.6</span></span>
+<span id="cb94-532"><a href="#cb94-532" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-533"><a href="#cb94-533" aria-hidden="true" tabindex="-1"></a>Back in the saddle. 2026-12-12-0939.</span>
+<span id="cb94-534"><a href="#cb94-534" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-537"><a href="#cb94-537" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-538"><a href="#cb94-538" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.32</span></span>
+<span id="cb94-539"><a href="#cb94-539" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-540"><a href="#cb94-540" aria-hidden="true" tabindex="-1"></a><span class="fu">vcov</span>(m4<span class="fl">.1</span>)</span>
+<span id="cb94-541"><a href="#cb94-541" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-542"><a href="#cb94-542" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-545"><a href="#cb94-545" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-546"><a href="#cb94-546" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.33</span></span>
+<span id="cb94-547"><a href="#cb94-547" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-548"><a href="#cb94-548" aria-hidden="true" tabindex="-1"></a><span class="fu">diag</span>(<span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span>
+<span id="cb94-549"><a href="#cb94-549" aria-hidden="true" tabindex="-1"></a><span class="fu">cov2cor</span>(<span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span>
+<span id="cb94-550"><a href="#cb94-550" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-551"><a href="#cb94-551" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-552"><a href="#cb94-552" aria-hidden="true" tabindex="-1"></a>The diagonal values in the variance/covariance matrix are the variances of $\mu$ and $\sigma$.</span>
+<span id="cb94-553"><a href="#cb94-553" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-556"><a href="#cb94-556" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-557"><a href="#cb94-557" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.34</span></span>
+<span id="cb94-558"><a href="#cb94-558" aria-hidden="true" tabindex="-1"></a>post <span class="ot">&lt;-</span> <span class="fu">extract.samples</span>( m4<span class="fl">.1</span>, <span class="at">n =</span> <span class="fl">1e4</span> )</span>
+<span id="cb94-559"><a href="#cb94-559" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>( post )</span>
+<span id="cb94-560"><a href="#cb94-560" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-561"><a href="#cb94-561" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-564"><a href="#cb94-564" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-565"><a href="#cb94-565" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.35</span></span>
+<span id="cb94-566"><a href="#cb94-566" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>( post )</span>
+<span id="cb94-567"><a href="#cb94-567" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-568"><a href="#cb94-568" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-571"><a href="#cb94-571" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-572"><a href="#cb94-572" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.36</span></span>
+<span id="cb94-573"><a href="#cb94-573" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(MASS)</span>
+<span id="cb94-574"><a href="#cb94-574" aria-hidden="true" tabindex="-1"></a>post <span class="ot">&lt;-</span> <span class="fu">mvrnorm</span>(<span class="at">n =</span> <span class="fl">1e4</span>, <span class="at">mu =</span> <span class="fu">coef</span>(m4<span class="fl">.1</span>), <span class="at">Sigma =</span> <span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span>
+<span id="cb94-575"><a href="#cb94-575" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-576"><a href="#cb94-576" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(post)</span>
+<span id="cb94-577"><a href="#cb94-577" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-578"><a href="#cb94-578" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-579"><a href="#cb94-579" aria-hidden="true" tabindex="-1"></a><span class="fu">## 4.4</span></span>
+<span id="cb94-580"><a href="#cb94-580" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-583"><a href="#cb94-583" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-584"><a href="#cb94-584" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.37</span></span>
+<span id="cb94-585"><a href="#cb94-585" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-586"><a href="#cb94-586" aria-hidden="true" tabindex="-1"></a><span class="fu">with</span>(d2, <span class="fu">plot</span>(height <span class="sc">~</span> weight))</span>
+<span id="cb94-587"><a href="#cb94-587" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-588"><a href="#cb94-588" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-589"><a href="#cb94-589" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.4.1</span></span>
+<span id="cb94-590"><a href="#cb94-590" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-593"><a href="#cb94-593" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-594"><a href="#cb94-594" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.38</span></span>
+<span id="cb94-595"><a href="#cb94-595" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-596"><a href="#cb94-596" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">2971</span>)</span>
+<span id="cb94-597"><a href="#cb94-597" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">100</span></span>
+<span id="cb94-598"><a href="#cb94-598" aria-hidden="true" tabindex="-1"></a>a <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(N, <span class="at">mean =</span> <span class="dv">178</span>, <span class="at">sd =</span> <span class="dv">20</span>)</span>
+<span id="cb94-599"><a href="#cb94-599" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(N, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">10</span>)</span>
+<span id="cb94-600"><a href="#cb94-600" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-601"><a href="#cb94-601" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-604"><a href="#cb94-604" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-605"><a href="#cb94-605" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.39</span></span>
+<span id="cb94-606"><a href="#cb94-606" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-607"><a href="#cb94-607" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="cn">NULL</span>, <span class="at">xlim =</span> <span class="fu">range</span>(d2<span class="sc">$</span>weight), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">100</span>, <span class="dv">400</span>),</span>
+<span id="cb94-608"><a href="#cb94-608" aria-hidden="true" tabindex="-1"></a><span class="at">xlab =</span> <span class="st">"weight"</span>, <span class="at">ylab =</span> <span class="st">"height"</span>)</span>
+<span id="cb94-609"><a href="#cb94-609" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">0</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
+<span id="cb94-610"><a href="#cb94-610" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">272</span>, <span class="at">lty =</span> <span class="dv">1</span>, <span class="at">lwd =</span> <span class="fl">0.5</span>)</span>
+<span id="cb94-611"><a href="#cb94-611" aria-hidden="true" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">"b ~ dnorm(0,10)"</span>)</span>
+<span id="cb94-612"><a href="#cb94-612" aria-hidden="true" tabindex="-1"></a>xbar <span class="ot">&lt;-</span> <span class="fu">mean</span>(d2<span class="sc">$</span>weight)</span>
+<span id="cb94-613"><a href="#cb94-613" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-614"><a href="#cb94-614" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>N ){</span>
+<span id="cb94-615"><a href="#cb94-615" aria-hidden="true" tabindex="-1"></a>  <span class="fu">curve</span>(a[i] <span class="sc">+</span> b[i]<span class="sc">*</span>(x<span class="sc">-</span>xbar), <span class="at">from =</span> <span class="fu">min</span>(d2<span class="sc">$</span>weight), <span class="at">to =</span> <span class="fu">max</span>(d2<span class="sc">$</span>weight), <span class="at">add =</span> <span class="cn">TRUE</span>, <span class="at">col =</span> <span class="fu">col.alpha</span>(<span class="st">"black"</span>, <span class="fl">0.2</span>)) }</span>
+<span id="cb94-616"><a href="#cb94-616" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-617"><a href="#cb94-617" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-620"><a href="#cb94-620" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-621"><a href="#cb94-621" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.40</span></span>
+<span id="cb94-622"><a href="#cb94-622" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-623"><a href="#cb94-623" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fu">rlnorm</span>(<span class="at">n =</span> <span class="fl">1e4</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb94-624"><a href="#cb94-624" aria-hidden="true" tabindex="-1"></a><span class="fu">dens</span>(b, <span class="at">xlim =</span> <span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">5</span>), <span class="at">adj =</span> <span class="fl">0.1</span>)</span>
+<span id="cb94-625"><a href="#cb94-625" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-626"><a href="#cb94-626" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-629"><a href="#cb94-629" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-630"><a href="#cb94-630" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.41</span></span>
+<span id="cb94-631"><a href="#cb94-631" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">2971</span>)</span>
+<span id="cb94-632"><a href="#cb94-632" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">100</span></span>
+<span id="cb94-633"><a href="#cb94-633" aria-hidden="true" tabindex="-1"></a>a <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(N, <span class="dv">178</span>, <span class="dv">20</span>)</span>
+<span id="cb94-634"><a href="#cb94-634" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> <span class="fu">rlnorm</span>(N, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb94-635"><a href="#cb94-635" aria-hidden="true" tabindex="-1"></a>xbar <span class="ot">&lt;-</span> <span class="fu">mean</span>(d2<span class="sc">$</span>weight)</span>
+<span id="cb94-636"><a href="#cb94-636" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-637"><a href="#cb94-637" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-640"><a href="#cb94-640" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-641"><a href="#cb94-641" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-r-code-4.41</span></span>
+<span id="cb94-642"><a href="#cb94-642" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-643"><a href="#cb94-643" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="cn">NULL</span>, <span class="at">xlim =</span> <span class="fu">range</span>(d2<span class="sc">$</span>weight), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">100</span>, <span class="dv">400</span>),</span>
+<span id="cb94-644"><a href="#cb94-644" aria-hidden="true" tabindex="-1"></a><span class="at">xlab =</span> <span class="st">"weight"</span>, <span class="at">ylab =</span> <span class="st">"height"</span>)</span>
+<span id="cb94-645"><a href="#cb94-645" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">0</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
+<span id="cb94-646"><a href="#cb94-646" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="dv">272</span>, <span class="at">lty =</span> <span class="dv">1</span>, <span class="at">lwd =</span> <span class="fl">0.5</span>)</span>
+<span id="cb94-647"><a href="#cb94-647" aria-hidden="true" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">"log(b) ~ dnorm(0,1)"</span>)</span>
+<span id="cb94-648"><a href="#cb94-648" aria-hidden="true" tabindex="-1"></a>xbar <span class="ot">&lt;-</span> <span class="fu">mean</span>(d2<span class="sc">$</span>weight)</span>
+<span id="cb94-649"><a href="#cb94-649" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-650"><a href="#cb94-650" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>N )</span>
+<span id="cb94-651"><a href="#cb94-651" aria-hidden="true" tabindex="-1"></a>  <span class="fu">curve</span>(a[i] <span class="sc">+</span> b[i]<span class="sc">*</span>(x<span class="sc">-</span>xbar), <span class="at">add =</span> <span class="cn">TRUE</span>, <span class="at">from =</span> <span class="fu">min</span>(d2<span class="sc">$</span>weight), <span class="at">to =</span> <span class="fu">max</span>(d2<span class="sc">$</span>weight), <span class="at">col =</span> <span class="fu">col.alpha</span>(<span class="st">"black"</span>, <span class="fl">0.2</span>))</span>
+<span id="cb94-652"><a href="#cb94-652" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-653"><a href="#cb94-653" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-654"><a href="#cb94-654" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.4.2</span></span>
+<span id="cb94-655"><a href="#cb94-655" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-658"><a href="#cb94-658" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-659"><a href="#cb94-659" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.42</span></span>
+<span id="cb94-660"><a href="#cb94-660" aria-hidden="true" tabindex="-1"></a>m4<span class="fl">.3</span> <span class="ot">&lt;-</span> <span class="fu">quap</span>(</span>
+<span id="cb94-661"><a href="#cb94-661" aria-hidden="true" tabindex="-1"></a>  <span class="fu">alist</span>(height <span class="sc">~</span> <span class="fu">dnorm</span>(mu, sigma),</span>
+<span id="cb94-662"><a href="#cb94-662" aria-hidden="true" tabindex="-1"></a>  mu <span class="ot">&lt;-</span> a <span class="sc">+</span> b<span class="sc">*</span>(weight <span class="sc">-</span> xbar),</span>
+<span id="cb94-663"><a href="#cb94-663" aria-hidden="true" tabindex="-1"></a>  a <span class="sc">~</span> <span class="fu">dnorm</span>(<span class="dv">178</span>, <span class="dv">20</span>),</span>
+<span id="cb94-664"><a href="#cb94-664" aria-hidden="true" tabindex="-1"></a>  b <span class="sc">~</span> <span class="fu">dlnorm</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
+<span id="cb94-665"><a href="#cb94-665" aria-hidden="true" tabindex="-1"></a>  sigma <span class="sc">~</span> <span class="fu">dunif</span>(<span class="dv">0</span>, <span class="dv">50</span>)),</span>
+<span id="cb94-666"><a href="#cb94-666" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> d2)</span>
+<span id="cb94-667"><a href="#cb94-667" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-668"><a href="#cb94-668" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-669"><a href="#cb94-669" aria-hidden="true" tabindex="-1"></a><span class="fu">### 4.4.3</span></span>
+<span id="cb94-670"><a href="#cb94-670" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-671"><a href="#cb94-671" aria-hidden="true" tabindex="-1"></a>View model using <span class="in">`precis()`</span>.</span>
+<span id="cb94-672"><a href="#cb94-672" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-675"><a href="#cb94-675" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-676"><a href="#cb94-676" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.44</span></span>
+<span id="cb94-677"><a href="#cb94-677" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>(m4<span class="fl">.3</span>)</span>
+<span id="cb94-678"><a href="#cb94-678" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-679"><a href="#cb94-679" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-682"><a href="#cb94-682" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb94-683"><a href="#cb94-683" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: lst-r-code-4.45</span></span>
+<span id="cb94-684"><a href="#cb94-684" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-685"><a href="#cb94-685" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">vcov</span>(m4<span class="fl">.3</span>), <span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb94-686"><a href="#cb94-686" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb94-687"><a href="#cb94-687" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-688"><a href="#cb94-688" aria-hidden="true" tabindex="-1"></a>Let's stop here. 2026-12-12-1034.</span>
+<span id="cb94-689"><a href="#cb94-689" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb94-690"><a href="#cb94-690" aria-hidden="true" tabindex="-1"></a>Start up again 2026-12-22-0809.</span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
