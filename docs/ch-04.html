@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-12-22">
+<meta name="dcterms.date" content="2026-12-27">
 
 <title>Chapter 4 – Gilmore rethinks</title>
 <style>
@@ -264,14 +264,14 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 22, 2026</p>
+      <p class="date">December 27, 2026</p>
     </div>
   </div>
   
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 22, 2026</p>
+      <p class="date-modified">December 27, 2026</p>
     </div>
   </div>
     
@@ -929,7 +929,7 @@ Figure&nbsp;16: Heatmap of posterior distribution from R Code 4.18 on p.&nbsp;85
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>      5%      94% 
-7.323232 8.252525 </code></pre>
+7.323232 8.272727 </code></pre>
 </div>
 </div>
 <p>Let’s next sample <em>n</em>=20 heights.</p>
@@ -1038,8 +1038,8 @@ Figure&nbsp;18
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>            mean        sd       5.5%      94.5%
-mu    154.607051 0.4119951 153.948603 155.265499
-sigma   7.731342 0.2913869   7.265649   8.197034</code></pre>
+mu    154.607021 0.4119946 153.948574 155.265468
+sigma   7.731332 0.2913859   7.265641   8.197023</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -1090,7 +1090,7 @@ sigma   7.731333 0.2913860   7.265642   8.197024</code></pre>
 <div class="cell-output cell-output-stdout">
 <pre><code>           mean        sd      5.5%     94.5%
 mu    177.86375 0.1002354 177.70356 178.02395
-sigma  24.51756 0.9289232  23.03296  26.00216</code></pre>
+sigma  24.51756 0.9289229  23.03297  26.00216</code></pre>
 </div>
 </div>
 <p>Sure enough, the interval for <span class="math inline">\(\mu\)</span> is narrower, but the interval for <span class="math inline">\(\sigma\)</span> is wider. There’s no free lunch.</p>
@@ -1106,8 +1106,8 @@ sigma  24.51756 0.9289232  23.03296  26.00216</code></pre>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>                mu        sigma
-mu    0.1697399988 0.0002186297
-sigma 0.0002186297 0.0849062980</code></pre>
+mu    0.1697395681 0.0002179822
+sigma 0.0002179822 0.0849057534</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -1116,17 +1116,17 @@ sigma 0.0002186297 0.0849062980</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb70"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb70-1"><a href="#cb70-1" aria-hidden="true" tabindex="-1"></a><span class="fu">diag</span>(<span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>       mu     sigma 
-0.1697400 0.0849063 </code></pre>
+<pre><code>        mu      sigma 
+0.16973957 0.08490575 </code></pre>
 </div>
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb72"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cov2cor</span>(<span class="fu">vcov</span>(m4<span class="fl">.1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>               mu       sigma
-mu    1.000000000 0.001821156
-sigma 0.001821156 1.000000000</code></pre>
+<pre><code>              mu      sigma
+mu    1.00000000 0.00181577
+sigma 0.00181577 1.00000000</code></pre>
 </div>
 </div>
 <p>The diagonal values in the variance/covariance matrix are the variances of <span class="math inline">\(\mu\)</span> and <span class="math inline">\(\sigma\)</span>.</p>
@@ -1138,12 +1138,12 @@ sigma 0.001821156 1.000000000</code></pre>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>        mu    sigma
-1 154.7944 8.124752
-2 153.9899 7.536251
-3 154.5609 7.702281
-4 155.0394 7.744360
-5 154.9680 7.653243
-6 154.8762 7.430102</code></pre>
+1 154.4731 7.252239
+2 154.3980 7.518888
+3 154.6317 6.994960
+4 155.0236 8.428630
+5 155.1554 7.757678
+6 154.0471 7.865802</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -1152,9 +1152,9 @@ sigma 0.001821156 1.000000000</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb76"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a><span class="fu">precis</span>( post )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>            mean        sd       5.5%     94.5%     histogram
-mu    154.608252 0.4110169 153.958433 155.26710       ▁▁▅▇▂▁▁
-sigma   7.727646 0.2892651   7.262991   8.18931 ▁▁▁▁▂▅▇▇▃▁▁▁▁</code></pre>
+<pre><code>            mean        sd     5.5%      94.5%    histogram
+mu    154.606444 0.4073119 153.9531 155.251998      ▁▁▅▇▂▁▁
+sigma   7.733355 0.2914382   7.2665   8.190814 ▁▁▁▁▂▅▇▇▃▁▁▁</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -1179,12 +1179,12 @@ Attaching package: 'MASS'</code></pre>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>           mu    sigma
-[1,] 155.3233 7.178801
-[2,] 153.8823 7.687285
-[3,] 154.1797 8.078147
-[4,] 153.9800 7.936210
-[5,] 154.6505 7.243772
-[6,] 154.0694 8.051864</code></pre>
+[1,] 155.0156 7.630642
+[2,] 153.7676 7.859153
+[3,] 154.8673 7.869078
+[4,] 154.4839 7.501013
+[5,] 154.5831 8.090414
+[6,] 154.6877 7.739959</code></pre>
 </div>
 </div>
 </section>
