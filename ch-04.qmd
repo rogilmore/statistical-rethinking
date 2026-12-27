@@ -750,3 +750,119 @@ shade(mu.PI, weight.seq)
 ```
 
 Let's stop here. 2026-12-22-0912.
+
+Restarting on 2026-12-27-0641.
+
+On p. 107, RM provides code that does what the `link` function does. Let's try it.
+
+
+```{r}
+#| label: lst-r-code-4.58
+
+post <- extract.samples(m4.3)
+mu.link <- function(weight) post$a + post$b*(weight - xbar)
+weight.seq <- seq(from = 25, to = 70, by = 1)
+mu <- sapply(weight.seq, mu.link)
+mu.mean <- apply(mu, 2, mean)
+mu.PI <- apply(mu, 2, PI, prob = 0.89)
+
+```
+
+Then we plot.
+
+```{r}
+#| label: fig-r-code-4.58
+plot(height ~ weight, data = d2, col = col.alpha(rangi2, 0.5))
+lines(weight.seq, mu.mean)
+shade(mu.PI, weight.seq)
+```
+
+Okay, so that also works. It also unpacks what the `link` function does. The `link` function is a convenience function that does the same thing as the code above, but in a more compact way.
+
+#### 4.4.3.5 Prediction intervals
+
+```{r}
+#| label: lst-r-code-4.59
+sim.height <- sim(m4.3, data = data.frame(weight = weight.seq))
+str(sim.height)
+```
+
+We want column 2, the simulated heights. Column 1 is the simulated weight values. Let's compute the prediction interval.
+
+```{r}
+#| label: lst-r-code-4.60
+height.PI <- apply(sim.height, 2, PI, prob = 0.89)
+```
+
+Put this all together and plot the prediction interval.
+
+```{r}
+#| label: fig-r-code-4.61
+#| fig-cap: "Plot of height vs weight with fitted line and .89 prediction interval"
+plot(height ~ weight, data = d2, col = col.alpha(rangi2, 0.5))
+lines(weight.seq, mu.mean)
+shade(mu.PI, weight.seq)
+shade(height.PI, weight.seq)
+```
+
+## 4.5 Curves!
+
+Plotting first.
+
+```{r}
+#| label: fig-4.5.1
+
+plot(height ~ weight, data = d)
+```
+
+On to polynomial regression.
+
+```{r}
+#| label: lst-r-code-4.65
+library(rethinking)
+data(Howell1)
+d <- Howell1
+
+d$weight_s <- (d$weight - mean(d$weight)) / sd(d$weight)
+d$weight_s2 <- d$weight_s^2
+
+m4.5 <- quap(
+  alist(
+    height ~ dnorm(mu, sigma),
+    mu <- a + b1*weight_s + b2*weight_s2,
+    a ~ dnorm(178, 20),
+    b1 ~ dlnorm(0, 1),
+    b2 ~ dlnorm(0, 1),
+    sigma ~ dunif(0, 50)
+  ),
+  data = d
+)
+```
+
+
+```{r}
+precis(m4.5)
+```
+
+Now plot this.
+
+```{r}
+#| label: lst-r-code-4.67
+
+weight.seq <- seq(from = -2.2, to = 2, length.out = 30)
+pred_dat <- list(weight_s = weight.seq, weight_s2 = weight.seq^2)
+mu <- link(m4.5, data = pred_dat)
+mu.mean <- apply(mu, 2, mean)
+mu.PI <- apply(mu, 2, PI, prob = 0.89)
+sim.height <- sim(m4.5, data = pred_dat)
+height.PI <- apply(sim.height, 2, PI, prob = 0.89)
+```
+
+```{r}
+#| label: fig-r-code-4.68
+
+plot(height ~ weight_s, data = d, col = col.alpha(rangi2, 0.5))
+lines(weight.seq, mu.mean)
+shade(mu.PI, weight.seq)
+shade(height.PI, weight.seq)
+```
